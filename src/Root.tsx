@@ -6,6 +6,7 @@ import { REELS } from "./reels/registry";
 import { timelineDuration } from "./documentary/Documentary";
 import { UntoldStoryDemo, UNTOLD_STORY_DEMO } from "./documentary/compositions/UntoldStoryDemo";
 import { LeadMasksDocumentary, LEAD_MASKS_DOCUMENTARY } from "./documentary/compositions/LeadMasksDocumentary";
+import { LeadMasksDocumentaryVertical, LEAD_MASKS_DOCUMENTARY_VERTICAL } from "./documentary/compositions/LeadMasksDocumentaryVertical";
 
 export const Root: React.FC = () => (
   <>
@@ -47,6 +48,15 @@ export const Root: React.FC = () => (
         height={1080}
         fps={30}
         durationInFrames={timelineDuration(LEAD_MASKS_DOCUMENTARY)}
+        defaultProps={{}}
+      />
+      <Composition
+        id="LeadMasksDocumentaryVertical"
+        component={LeadMasksDocumentaryVertical}
+        width={WIDTH}
+        height={HEIGHT}
+        fps={FPS}
+        durationInFrames={timelineDuration(LEAD_MASKS_DOCUMENTARY_VERTICAL)}
         defaultProps={{}}
       />
     </Folder>
