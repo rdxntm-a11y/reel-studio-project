@@ -57,7 +57,12 @@ jobs:
           if [ "$COMPOSITION" = "CiaJfkOswaldVertical" ]; then
             for f in \
               public/reels/cia-jfk-oswald-coverup-hinglish/vo.wav \
-              public/reels/cia-jfk-oswald-coverup-hinglish/captions.words.json
+              public/reels/cia-jfk-oswald-coverup-hinglish/captions.words.json \
+              public/reels/cia-jfk-oswald-coverup/audio/ambient-bed.mp3 \
+              public/reels/cia-jfk-oswald-coverup/audio/sfx-bass-hit.mp3 \
+              public/reels/cia-jfk-oswald-coverup/audio/sfx-whoosh.mp3 \
+              public/reels/cia-jfk-oswald-coverup/audio/sfx-paper.mp3 \
+              public/reels/cia-jfk-oswald-coverup/audio/sfx-tick.mp3
             do
               if [ ! -f "$f" ]; then
                 echo "Missing required Hinglish asset: $f"

@@ -41,9 +41,13 @@ export type SceneCopy = {
 export type SceneVisual = {
   scene_id: CiaSceneId;
   visual_type: "archival_photo" | "editorial_graphic";
-  image: string;
-  imageLabel: string;
-  credit: string;
+  image?: string;
+  imageLabel?: string;
+  credit?: string;
+  secondaryImage?: string;
+  secondaryImageLabel?: string;
+  secondaryCredit?: string;
+  backdropImage?: string;
   badge?: string;
   move: "push" | "pull" | "driftUp" | "panLeft" | "panRight";
 };
@@ -61,12 +65,12 @@ export const SCENE_VISUALS: SceneVisual[] = [
   },
   {
     scene_id: "official_basis",
-    visual_type: "editorial_graphic",
+    visual_type: "archival_photo",
     image: `${MEDIA}/John_F_Kennedy_White_House_color_photo_portrait.jpg`,
     imageLabel: "President John F. Kennedy (official portrait)",
     credit: "Photo: Cecil W. Stoughton, White House / JFK Library (Public Domain)",
-    badge: "EDITORIAL CONTEXT GRAPHIC",
-    move: "driftUp",
+    badge: "ARCHIVAL PHOTO",
+    move: "pull",
   },
   {
     scene_id: "pre_1963_file",
@@ -74,43 +78,42 @@ export const SCENE_VISUALS: SceneVisual[] = [
     image: `${MEDIA}/Lee_Harvey_Oswald-USMC.jpg`,
     imageLabel: "Lee Harvey Oswald, U.S. Marine Corps photo",
     credit: "Photo: U.S. Marine Corps / Wikimedia Commons (Public Domain)",
-    move: "panLeft",
+    secondaryImage: `${MEDIA}/Lee_Harvey_Oswald_arrest_card_1963.jpg`,
+    secondaryImageLabel: "Oswald arrest card, Dallas Police, 1963",
+    secondaryCredit: "Photo: Dallas Police / Warren Commission / Wikimedia Commons (Public Domain)",
+    move: "push",
   },
   {
     scene_id: "misleading_accounts",
-    visual_type: "editorial_graphic",
-    image: `${MEDIA}/Texas_School_Book_Depository_from_Houston_Street,_CE360.jpg`,
-    imageLabel: "Texas School Book Depository, Warren Commission exhibit CE360",
-    credit: "Photo: Warren Commission exhibit / Wikimedia Commons (Public Domain)",
-    badge: "REPORT ALLEGATION — EDITORIAL GRAPHIC",
-    move: "driftUp",
-  },
-  {
-    scene_id: "joannides_role",
-    visual_type: "editorial_graphic",
-    image: `${MEDIA}/Lee_Harvey_Oswald_arrest_card_1963.jpg`,
-    imageLabel: "Oswald arrest card, Dallas Police, 1963",
-    credit: "Photo: Dallas Police / Warren Commission / Wikimedia Commons (Public Domain)",
-    badge: "REPORT EXCERPT GRAPHIC",
-    move: "panRight",
-  },
-  {
-    scene_id: "critical_caveat",
     visual_type: "archival_photo",
     image: `${MEDIA}/Texas_School_Book_Depository_from_Houston_Street,_CE360.jpg`,
     imageLabel: "Texas School Book Depository, Warren Commission exhibit CE360",
     credit: "Photo: Warren Commission exhibit / Wikimedia Commons (Public Domain)",
-    badge: "KEY CAVEAT FROM REPORT",
+    badge: "ARCHIVAL PHOTO",
+    move: "push",
+  },
+  {
+    scene_id: "joannides_role",
+    visual_type: "editorial_graphic",
+    badge: "REPORT TIMELINE GRAPHIC",
+    move: "push",
+  },
+  {
+    scene_id: "critical_caveat",
+    visual_type: "editorial_graphic",
+    backdropImage: `${MEDIA}/Texas_School_Book_Depository_from_Houston_Street,_CE360.jpg`,
+    credit: "Backdrop: Warren Commission exhibit CE360 / Wikimedia Commons (Public Domain)",
+    badge: "EVIDENCE CAVEAT",
     move: "pull",
   },
   {
     scene_id: "rebuke_close",
-    visual_type: "editorial_graphic",
+    visual_type: "archival_photo",
     image: `${MEDIA}/Warren_commission_cover.jpg`,
     imageLabel: "Warren Commission report cover (archival document)",
     credit: "Image: Warren Commission / Wikimedia Commons (Public Domain)",
     badge: "REPORT RECOMMENDATION — NOT ENACTED LAW",
-    move: "driftUp",
+    move: "pull",
   },
 ];
 
@@ -126,7 +129,7 @@ export const HINGLISH_COPY: SceneCopy[] = [
     kicker: "OFFICIAL BASIS",
     headline: "Yeh internet theory nahi, ek official report hai",
     body: "US House Oversight Task Force ne 30 Nov 2026 ko 'What We Know Now' release ki — declassified JFK records par based.",
-    badge: "EDITORIAL CONTEXT GRAPHIC",
+    badge: "ARCHIVAL PHOTO",
   },
   {
     scene_id: "pre_1963_file",
@@ -139,21 +142,21 @@ export const HINGLISH_COPY: SceneCopy[] = [
     kicker: "REPORT ALLEGATION",
     headline: "Investigators ko misleading accounts diye gaye",
     body: "Report allege karti hai: senior CIA officials ne agency jo jaanti thi, uski poori picture nahi di.",
-    badge: "REPORT ALLEGATION — EDITORIAL GRAPHIC",
+    badge: "ARCHIVAL PHOTO",
   },
   {
     scene_id: "joannides_role",
     kicker: "JOANNIDES / HSCA",
     headline: "Role chhupaya, investigation obstruct hui",
     body: "George Joannides ne HSCA liaison role mein apna 1963 ka role chhupaya — report ka allegation.",
-    badge: "REPORT EXCERPT GRAPHIC",
+    badge: "REPORT TIMELINE GRAPHIC",
   },
   {
     scene_id: "critical_caveat",
     kicker: "CRITICAL CAVEAT",
     headline: "Report CIA ko plot ka hissa nahi kehti",
     body: "Sawaal credibility aur disclosure ka hai — proven murder conspiracy ka nahi. Yeh report ka apna caveat hai.",
-    badge: "KEY CAVEAT FROM REPORT",
+    badge: "EVIDENCE CAVEAT",
   },
   {
     scene_id: "rebuke_close",
@@ -176,7 +179,7 @@ export const EN_COPY: SceneCopy[] = [
     kicker: "OFFICIAL BASIS",
     headline: "Not an internet theory — an official report",
     body: "The U.S. House Oversight Task Force released “What We Know Now” (Nov 30, 2026), based on declassified JFK records.",
-    badge: "EDITORIAL CONTEXT GRAPHIC",
+    badge: "ARCHIVAL PHOTO",
   },
   {
     scene_id: "pre_1963_file",
@@ -189,21 +192,21 @@ export const EN_COPY: SceneCopy[] = [
     kicker: "REPORT ALLEGATION",
     headline: "Investigators got misleading accounts",
     body: "The report alleges senior CIA officials gave misleading accounts of what the agency knew about Oswald.",
-    badge: "REPORT ALLEGATION — EDITORIAL GRAPHIC",
+    badge: "ARCHIVAL PHOTO",
   },
   {
     scene_id: "joannides_role",
     kicker: "JOANNIDES / HSCA",
     headline: "A concealed role, an obstructed inquiry",
     body: "It alleges George Joannides hid his 1963 role while serving as HSCA liaison and obstructed investigators.",
-    badge: "REPORT EXCERPT GRAPHIC",
+    badge: "REPORT TIMELINE GRAPHIC",
   },
   {
     scene_id: "critical_caveat",
     kicker: "CRITICAL CAVEAT",
     headline: "The report does NOT allege a CIA plot",
     body: "The issue is credibility and disclosure — not a proven murder conspiracy. This is the report's own caveat.",
-    badge: "KEY CAVEAT FROM REPORT",
+    badge: "EVIDENCE CAVEAT",
   },
   {
     scene_id: "rebuke_close",
@@ -214,22 +217,32 @@ export const EN_COPY: SceneCopy[] = [
   },
 ];
 
-// Hinglish timing source of truth (from production/langs/hinglish/timing.json) with +15 frames tail padding.
+// Hinglish timing source of truth (locked contiguous frame map over vo.wav + 0.8s tail padding).
 export const HINGLISH_TIMING: LangTiming = {
   fps: 30,
-  audio: { path: "reels/cia-jfk-oswald-coverup-hinglish/vo.wav", durationSec: 124.056009, lastWordEndSec: 122.62, tailPaddingSec: 1.0 },
-  totalDurationSec: 124.12,
-  totalFrames: 3724,
+  audio: { path: "reels/cia-jfk-oswald-coverup-hinglish/vo.wav", durationSec: 114.576009, lastWordEndSec: 113.32, tailPaddingSec: 0.8 },
+  totalDurationSec: 115.376009,
+  totalFrames: 3462,
   scenes: [
-    { scene_id: "hook", startSec: 0, endSec: 12.08, durationSec: 12.08, startFrame: 0, endFrame: 362, durationInFrames: 362 },
-    { scene_id: "official_basis", startSec: 12.067, endSec: 34.62, durationSec: 22.553, startFrame: 362, endFrame: 1039, durationInFrames: 677 },
-    { scene_id: "pre_1963_file", startSec: 34.633, endSec: 53.44, durationSec: 18.807, startFrame: 1039, endFrame: 1603, durationInFrames: 564 },
-    { scene_id: "misleading_accounts", startSec: 53.433, endSec: 68.46, durationSec: 15.027, startFrame: 1603, endFrame: 2054, durationInFrames: 451 },
-    { scene_id: "joannides_role", startSec: 68.467, endSec: 90.48, durationSec: 22.013, startFrame: 2054, endFrame: 2714, durationInFrames: 660 },
-    { scene_id: "critical_caveat", startSec: 90.467, endSec: 107.86, durationSec: 17.393, startFrame: 2714, endFrame: 3236, durationInFrames: 522 },
-    { scene_id: "rebuke_close", startSec: 107.867, endSec: 124.12, durationSec: 16.253, startFrame: 3236, endFrame: 3724, durationInFrames: 488 },
+    { scene_id: "hook", startSec: 0, endSec: 12.067, durationSec: 12.067, startFrame: 0, endFrame: 362, durationInFrames: 362 },
+    { scene_id: "official_basis", startSec: 12.067, endSec: 32.033, durationSec: 19.966, startFrame: 362, endFrame: 961, durationInFrames: 599 },
+    { scene_id: "pre_1963_file", startSec: 32.033, endSec: 49.367, durationSec: 17.334, startFrame: 961, endFrame: 1481, durationInFrames: 520 },
+    { scene_id: "misleading_accounts", startSec: 49.367, endSec: 63.467, durationSec: 14.1, startFrame: 1481, endFrame: 1904, durationInFrames: 423 },
+    { scene_id: "joannides_role", startSec: 63.467, endSec: 82.567, durationSec: 19.1, startFrame: 1904, endFrame: 2477, durationInFrames: 573 },
+    { scene_id: "critical_caveat", startSec: 82.567, endSec: 99.233, durationSec: 16.666, startFrame: 2477, endFrame: 2977, durationInFrames: 500 },
+    { scene_id: "rebuke_close", startSec: 99.233, endSec: 115.4, durationSec: 16.167, startFrame: 2977, endFrame: 3462, durationInFrames: 485 },
   ],
 };
+
+// Scene-local beats (frames) shared by visuals and sound cues.
+export const CIA_BEATS = {
+  official_basis: { callout1: 138, callout2: 302 },
+  pre_1963_file: { chip1: 198, cut: 260, chip2: 295 },
+  misleading_accounts: { pullQuote: 152, allegation: 348 },
+  joannides_role: { header: 4, node1: 180, node2: 318, conflict: 421, stamp: 480 },
+  critical_caveat: { caveat: 52, proof: 152, context: 300 },
+  rebuke_close: { callout: 152, stamp: 316 },
+} as const;
 
 // English fallback timing (proportional, no-audio-safe). Used when EN audio/captions aren't generated.
 export const EN_TIMING: LangTiming = {

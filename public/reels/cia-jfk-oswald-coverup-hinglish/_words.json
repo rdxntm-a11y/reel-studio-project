@@ -1,0 +1,1297 @@
+[
+  {
+    "word": "агр",
+    "start": 0.0,
+    "end": 0.42
+  },
+  {
+    "word": "two",
+    "start": 0.42,
+    "end": 0.7
+  },
+  {
+    "word": "-hazar",
+    "start": 0.7,
+    "end": 1.1
+  },
+  {
+    "word": "chabis",
+    "start": 1.1,
+    "end": 1.62
+  },
+  {
+    "word": "ki",
+    "start": 1.62,
+    "end": 1.96
+  },
+  {
+    "word": "1",
+    "start": 1.96,
+    "end": 2.3
+  },
+  {
+    "word": "-house",
+    "start": 2.3,
+    "end": 2.48
+  },
+  {
+    "word": "report",
+    "start": 2.48,
+    "end": 2.96
+  },
+  {
+    "word": "ki",
+    "start": 2.96,
+    "end": 3.2
+  },
+  {
+    "word": "baat",
+    "start": 3.2,
+    "end": 3.48
+  },
+  {
+    "word": "mani,",
+    "start": 3.48,
+    "end": 3.94
+  },
+  {
+    "word": "so",
+    "start": 4.28,
+    "end": 4.28
+  },
+  {
+    "word": "jfkcmsi",
+    "start": 4.28,
+    "end": 5.8
+  },
+  {
+    "word": "hai,",
+    "start": 5.8,
+    "end": 6.16
+  },
+  {
+    "word": "or",
+    "start": 6.34,
+    "end": 6.42
+  },
+  {
+    "word": "oswald",
+    "start": 6.42,
+    "end": 6.94
+  },
+  {
+    "word": "kulikar,",
+    "start": 6.94,
+    "end": 7.5
+  },
+  {
+    "word": "jo",
+    "start": 7.5,
+    "end": 7.8
+  },
+  {
+    "word": "official",
+    "start": 7.8,
+    "end": 8.2
+  },
+  {
+    "word": "story",
+    "start": 8.2,
+    "end": 8.68
+  },
+  {
+    "word": "saalotak",
+    "start": 8.68,
+    "end": 9.22
+  },
+  {
+    "word": "batai",
+    "start": 9.22,
+    "end": 9.66
+  },
+  {
+    "word": "gai,",
+    "start": 9.66,
+    "end": 10.06
+  },
+  {
+    "word": "bahapuri",
+    "start": 10.22,
+    "end": 10.72
+  },
+  {
+    "word": "nahiti.",
+    "start": 10.72,
+    "end": 11.36
+  },
+  {
+    "word": "Yahak",
+    "start": 12.4,
+    "end": 12.68
+  },
+  {
+    "word": "conclusion",
+    "start": 12.68,
+    "end": 13.04
+  },
+  {
+    "word": "kisi",
+    "start": 13.04,
+    "end": 13.54
+  },
+  {
+    "word": "random",
+    "start": 13.54,
+    "end": 13.96
+  },
+  {
+    "word": "internet",
+    "start": 13.96,
+    "end": 14.62
+  },
+  {
+    "word": "theory",
+    "start": 14.62,
+    "end": 15.06
+  },
+  {
+    "word": "sin",
+    "start": 15.06,
+    "end": 15.36
+  },
+  {
+    "word": "haya.",
+    "start": 15.36,
+    "end": 15.7
+  },
+  {
+    "word": "US",
+    "start": 16.86,
+    "end": 17.22
+  },
+  {
+    "word": "House",
+    "start": 17.22,
+    "end": 17.68
+  },
+  {
+    "word": "Oversight",
+    "start": 17.68,
+    "end": 18.38
+  },
+  {
+    "word": "Task",
+    "start": 18.38,
+    "end": 18.8
+  },
+  {
+    "word": "Force",
+    "start": 18.8,
+    "end": 19.22
+  },
+  {
+    "word": "netis",
+    "start": 19.22,
+    "end": 19.8
+  },
+  {
+    "word": "Navambar",
+    "start": 19.8,
+    "end": 20.3
+  },
+  {
+    "word": "2",
+    "start": 20.3,
+    "end": 20.66
+  },
+  {
+    "word": "-hazar",
+    "start": 20.66,
+    "end": 20.94
+  },
+  {
+    "word": "chabis",
+    "start": 20.94,
+    "end": 21.48
+  },
+  {
+    "word": "ko",
+    "start": 21.48,
+    "end": 21.8
+  },
+  {
+    "word": "what",
+    "start": 21.8,
+    "end": 22.18
+  },
+  {
+    "word": "we",
+    "start": 22.18,
+    "end": 22.4
+  },
+  {
+    "word": "know",
+    "start": 22.4,
+    "end": 22.6
+  },
+  {
+    "word": "now",
+    "start": 22.6,
+    "end": 22.94
+  },
+  {
+    "word": "report",
+    "start": 22.94,
+    "end": 23.34
+  },
+  {
+    "word": "release",
+    "start": 23.34,
+    "end": 23.8
+  },
+  {
+    "word": "ki,",
+    "start": 23.8,
+    "end": 24.26
+  },
+  {
+    "word": "jo",
+    "start": 24.46,
+    "end": 24.48
+  },
+  {
+    "word": "Trump",
+    "start": 24.48,
+    "end": 24.72
+  },
+  {
+    "word": "ke",
+    "start": 24.72,
+    "end": 24.94
+  },
+  {
+    "word": "janvari",
+    "start": 24.94,
+    "end": 25.42
+  },
+  {
+    "word": "2",
+    "start": 25.42,
+    "end": 25.66
+  },
+  {
+    "word": "-hazar",
+    "start": 25.66,
+    "end": 26.02
+  },
+  {
+    "word": "5",
+    "start": 26.02,
+    "end": 26.34
+  },
+  {
+    "word": "-6",
+    "start": 26.34,
+    "end": 26.52
+  },
+  {
+    "word": "executive",
+    "start": 26.52,
+    "end": 27.12
+  },
+  {
+    "word": "order",
+    "start": 27.12,
+    "end": 27.66
+  },
+  {
+    "word": "ke",
+    "start": 27.66,
+    "end": 27.94
+  },
+  {
+    "word": "baat",
+    "start": 27.94,
+    "end": 28.22
+  },
+  {
+    "word": "Declacified",
+    "start": 28.22,
+    "end": 29.22
+  },
+  {
+    "word": "JFK",
+    "start": 29.22,
+    "end": 30.0
+  },
+  {
+    "word": "Records",
+    "start": 30.0,
+    "end": 30.42
+  },
+  {
+    "word": "per",
+    "start": 30.42,
+    "end": 30.7
+  },
+  {
+    "word": "based",
+    "start": 30.7,
+    "end": 31.0
+  },
+  {
+    "word": "thi.",
+    "start": 31.0,
+    "end": 31.36
+  },
+  {
+    "word": "Report",
+    "start": 32.7,
+    "end": 32.72
+  },
+  {
+    "word": "ke",
+    "start": 32.72,
+    "end": 32.92
+  },
+  {
+    "word": "mutabik",
+    "start": 32.92,
+    "end": 33.56
+  },
+  {
+    "word": "CIK",
+    "start": 33.56,
+    "end": 34.34
+  },
+  {
+    "word": "Oswald",
+    "start": 34.34,
+    "end": 34.88
+  },
+  {
+    "word": "per",
+    "start": 34.88,
+    "end": 35.16
+  },
+  {
+    "word": "Assassination",
+    "start": 35.16,
+    "end": 35.94
+  },
+  {
+    "word": "se",
+    "start": 35.94,
+    "end": 36.24
+  },
+  {
+    "word": "pehle",
+    "start": 36.24,
+    "end": 36.56
+  },
+  {
+    "word": "kafi",
+    "start": 36.56,
+    "end": 36.96
+  },
+  {
+    "word": "interest",
+    "start": 36.96,
+    "end": 37.36
+  },
+  {
+    "word": "tha.",
+    "start": 37.36,
+    "end": 37.72
+  },
+  {
+    "word": "Unni",
+    "start": 38.82,
+    "end": 39.06
+  },
+  {
+    "word": "saun",
+    "start": 39.06,
+    "end": 39.52
+  },
+  {
+    "word": "satse",
+    "start": 39.52,
+    "end": 40.04
+  },
+  {
+    "word": "unni",
+    "start": 40.04,
+    "end": 40.54
+  },
+  {
+    "word": "saut",
+    "start": 40.54,
+    "end": 40.9
+  },
+  {
+    "word": "thir",
+    "start": 40.9,
+    "end": 41.02
+  },
+  {
+    "word": "satse",
+    "start": 41.02,
+    "end": 41.28
+  },
+  {
+    "word": "ke",
+    "start": 41.28,
+    "end": 41.48
+  },
+  {
+    "word": "Beach",
+    "start": 41.48,
+    "end": 41.72
+  },
+  {
+    "word": "BSA",
+    "start": 41.72,
+    "end": 42.32
+  },
+  {
+    "word": "Zyada",
+    "start": 42.32,
+    "end": 42.74
+  },
+  {
+    "word": "CI",
+    "start": 42.74,
+    "end": 43.16
+  },
+  {
+    "word": "employees",
+    "start": 43.16,
+    "end": 43.78
+  },
+  {
+    "word": "ya",
+    "start": 43.78,
+    "end": 44.22
+  },
+  {
+    "word": "officials",
+    "start": 44.22,
+    "end": 44.82
+  },
+  {
+    "word": "ne",
+    "start": 44.82,
+    "end": 45.06
+  },
+  {
+    "word": "Oswald",
+    "start": 45.06,
+    "end": 45.62
+  },
+  {
+    "word": "per",
+    "start": 45.62,
+    "end": 45.98
+  },
+  {
+    "word": "Intelligence",
+    "start": 45.98,
+    "end": 46.46
+  },
+  {
+    "word": "Reports",
+    "start": 46.46,
+    "end": 47.12
+  },
+  {
+    "word": "draft",
+    "start": 47.12,
+    "end": 47.56
+  },
+  {
+    "word": "ya",
+    "start": 47.56,
+    "end": 47.84
+  },
+  {
+    "word": "sain",
+    "start": 47.84,
+    "end": 48.14
+  },
+  {
+    "word": "ki",
+    "start": 48.14,
+    "end": 48.4
+  },
+  {
+    "word": "thi.",
+    "start": 48.4,
+    "end": 48.92
+  },
+  {
+    "word": "Report",
+    "start": 49.86,
+    "end": 50.12
+  },
+  {
+    "word": "ya",
+    "start": 50.12,
+    "end": 50.3
+  },
+  {
+    "word": "he",
+    "start": 50.3,
+    "end": 50.48
+  },
+  {
+    "word": "bhi",
+    "start": 50.48,
+    "end": 50.7
+  },
+  {
+    "word": "alleged",
+    "start": 50.7,
+    "end": 51.0
+  },
+  {
+    "word": "kirti",
+    "start": 51.0,
+    "end": 51.48
+  },
+  {
+    "word": "he",
+    "start": 51.48,
+    "end": 51.76
+  },
+  {
+    "word": "ki",
+    "start": 51.76,
+    "end": 52.06
+  },
+  {
+    "word": "baad",
+    "start": 52.06,
+    "end": 52.38
+  },
+  {
+    "word": "me",
+    "start": 52.38,
+    "end": 52.58
+  },
+  {
+    "word": "senior",
+    "start": 52.58,
+    "end": 52.88
+  },
+  {
+    "word": "CI",
+    "start": 52.88,
+    "end": 53.44
+  },
+  {
+    "word": "officials",
+    "start": 53.44,
+    "end": 54.08
+  },
+  {
+    "word": "ne",
+    "start": 54.08,
+    "end": 54.42
+  },
+  {
+    "word": "investigators",
+    "start": 54.42,
+    "end": 55.4
+  },
+  {
+    "word": "ko",
+    "start": 55.4,
+    "end": 55.64
+  },
+  {
+    "word": "ya",
+    "start": 55.64,
+    "end": 55.82
+  },
+  {
+    "word": "puri",
+    "start": 55.82,
+    "end": 56.22
+  },
+  {
+    "word": "picture",
+    "start": 56.22,
+    "end": 56.54
+  },
+  {
+    "word": "nahi",
+    "start": 56.54,
+    "end": 56.88
+  },
+  {
+    "word": "di",
+    "start": 56.88,
+    "end": 57.24
+  },
+  {
+    "word": "And",
+    "start": 57.24,
+    "end": 57.56
+  },
+  {
+    "word": "in",
+    "start": 57.56,
+    "end": 57.62
+  },
+  {
+    "word": "the",
+    "start": 57.62,
+    "end": 57.88
+  },
+  {
+    "word": "same",
+    "start": 57.88,
+    "end": 57.88
+  },
+  {
+    "word": "world,",
+    "start": 57.88,
+    "end": 58.14
+  },
+  {
+    "word": "the",
+    "start": 58.72,
+    "end": 58.86
+  },
+  {
+    "word": "agency",
+    "start": 58.86,
+    "end": 59.24
+  },
+  {
+    "word": "knew",
+    "start": 59.24,
+    "end": 59.82
+  },
+  {
+    "word": "this",
+    "start": 59.82,
+    "end": 60.72
+  },
+  {
+    "word": "per",
+    "start": 60.72,
+    "end": 60.96
+  },
+  {
+    "word": "misleding",
+    "start": 60.96,
+    "end": 61.58
+  },
+  {
+    "word": "accounts.",
+    "start": 61.58,
+    "end": 62.04
+  },
+  {
+    "word": "Report",
+    "start": 63.26,
+    "end": 63.68
+  },
+  {
+    "word": "me",
+    "start": 63.68,
+    "end": 63.94
+  },
+  {
+    "word": "George",
+    "start": 63.94,
+    "end": 64.3
+  },
+  {
+    "word": "Johanidis's",
+    "start": 64.3,
+    "end": 65.22
+  },
+  {
+    "word": "role",
+    "start": 65.22,
+    "end": 65.44
+  },
+  {
+    "word": "has",
+    "start": 65.44,
+    "end": 65.74
+  },
+  {
+    "word": "also",
+    "start": 65.74,
+    "end": 65.74
+  },
+  {
+    "word": "been",
+    "start": 65.74,
+    "end": 66.24
+  },
+  {
+    "word": "opened.",
+    "start": 66.24,
+    "end": 66.28
+  },
+  {
+    "word": "Alligation",
+    "start": 67.84,
+    "end": 68.58
+  },
+  {
+    "word": "is",
+    "start": 68.58,
+    "end": 68.94
+  },
+  {
+    "word": "here",
+    "start": 68.94,
+    "end": 69.24
+  },
+  {
+    "word": "that",
+    "start": 69.24,
+    "end": 69.62
+  },
+  {
+    "word": "in",
+    "start": 69.62,
+    "end": 69.62
+  },
+  {
+    "word": "the",
+    "start": 69.62,
+    "end": 69.86
+  },
+  {
+    "word": "UNI",
+    "start": 69.86,
+    "end": 70.08
+  },
+  {
+    "word": "SOT",
+    "start": 70.08,
+    "end": 70.3
+  },
+  {
+    "word": "there",
+    "start": 70.3,
+    "end": 70.52
+  },
+  {
+    "word": "is",
+    "start": 70.52,
+    "end": 71.12
+  },
+  {
+    "word": "an",
+    "start": 71.12,
+    "end": 71.32
+  },
+  {
+    "word": "anti",
+    "start": 71.32,
+    "end": 71.46
+  },
+  {
+    "word": "-castro",
+    "start": 71.46,
+    "end": 72.02
+  },
+  {
+    "word": "operations",
+    "start": 72.02,
+    "end": 72.64
+  },
+  {
+    "word": "in",
+    "start": 72.64,
+    "end": 73.26
+  },
+  {
+    "word": "the",
+    "start": 73.26,
+    "end": 73.36
+  },
+  {
+    "word": "Office",
+    "start": 73.36,
+    "end": 73.62
+  },
+  {
+    "word": "of",
+    "start": 73.62,
+    "end": 74.0
+  },
+  {
+    "word": "the",
+    "start": 74.0,
+    "end": 74.0
+  },
+  {
+    "word": "Office",
+    "start": 74.0,
+    "end": 74.0
+  },
+  {
+    "word": "of",
+    "start": 74.0,
+    "end": 74.64
+  },
+  {
+    "word": "Health",
+    "start": 74.64,
+    "end": 74.64
+  },
+  {
+    "word": "Select",
+    "start": 74.64,
+    "end": 75.26
+  },
+  {
+    "word": "Committee",
+    "start": 75.26,
+    "end": 75.8
+  },
+  {
+    "word": "on",
+    "start": 75.8,
+    "end": 76.06
+  },
+  {
+    "word": "Assassination's",
+    "start": 76.06,
+    "end": 77.14
+  },
+  {
+    "word": "7th",
+    "start": 77.14,
+    "end": 77.6
+  },
+  {
+    "word": "Liaison",
+    "start": 77.6,
+    "end": 78.12
+  },
+  {
+    "word": "role",
+    "start": 78.12,
+    "end": 78.46
+  },
+  {
+    "word": "has",
+    "start": 78.46,
+    "end": 78.72
+  },
+  {
+    "word": "been",
+    "start": 78.72,
+    "end": 78.72
+  },
+  {
+    "word": "released",
+    "start": 78.72,
+    "end": 78.72
+  },
+  {
+    "word": "in",
+    "start": 78.72,
+    "end": 78.72
+  },
+  {
+    "word": "its",
+    "start": 78.72,
+    "end": 78.98
+  },
+  {
+    "word": "first",
+    "start": 78.98,
+    "end": 79.26
+  },
+  {
+    "word": "role,",
+    "start": 79.26,
+    "end": 79.72
+  },
+  {
+    "word": "and",
+    "start": 80.42,
+    "end": 80.78
+  },
+  {
+    "word": "the",
+    "start": 80.78,
+    "end": 80.88
+  },
+  {
+    "word": "investigators",
+    "start": 80.88,
+    "end": 81.66
+  },
+  {
+    "word": "have",
+    "start": 81.66,
+    "end": 83.26
+  },
+  {
+    "word": "been",
+    "start": 83.26,
+    "end": 83.26
+  },
+  {
+    "word": "obstructed.",
+    "start": 83.26,
+    "end": 83.54
+  },
+  {
+    "word": "But",
+    "start": 83.54,
+    "end": 84.2
+  },
+  {
+    "word": "one",
+    "start": 84.2,
+    "end": 84.6
+  },
+  {
+    "word": "thing",
+    "start": 84.6,
+    "end": 84.88
+  },
+  {
+    "word": "is",
+    "start": 84.88,
+    "end": 84.96
+  },
+  {
+    "word": "a",
+    "start": 84.96,
+    "end": 84.96
+  },
+  {
+    "word": "matter",
+    "start": 84.96,
+    "end": 85.18
+  },
+  {
+    "word": "of",
+    "start": 85.18,
+    "end": 85.9
+  },
+  {
+    "word": "truth.",
+    "start": 85.9,
+    "end": 85.9
+  },
+  {
+    "word": "Report",
+    "start": 86.82,
+    "end": 87.66
+  },
+  {
+    "word": "Khod",
+    "start": 87.66,
+    "end": 88.02
+  },
+  {
+    "word": "yaa",
+    "start": 88.02,
+    "end": 88.3
+  },
+  {
+    "word": "nahi",
+    "start": 88.3,
+    "end": 88.54
+  },
+  {
+    "word": "kehati",
+    "start": 88.54,
+    "end": 88.92
+  },
+  {
+    "word": "kisi",
+    "start": 88.92,
+    "end": 89.32
+  },
+  {
+    "word": "aya",
+    "start": 89.32,
+    "end": 89.62
+  },
+  {
+    "word": "nahi",
+    "start": 89.62,
+    "end": 89.82
+  },
+  {
+    "word": "jf",
+    "start": 89.82,
+    "end": 90.36
+  },
+  {
+    "word": "kisi",
+    "start": 90.36,
+    "end": 90.76
+  },
+  {
+    "word": "aya",
+    "start": 90.76,
+    "end": 91.04
+  },
+  {
+    "word": "nai",
+    "start": 91.04,
+    "end": 91.04
+  },
+  {
+    "word": "jf",
+    "start": 91.04,
+    "end": 91.04
+  },
+  {
+    "word": "kisi",
+    "start": 91.04,
+    "end": 91.04
+  },
+  {
+    "word": "aya",
+    "start": 91.04,
+    "end": 91.14
+  },
+  {
+    "word": "nai",
+    "start": 91.14,
+    "end": 91.14
+  },
+  {
+    "word": "jf",
+    "start": 91.14,
+    "end": 91.36
+  },
+  {
+    "word": "kisi",
+    "start": 91.36,
+    "end": 91.36
+  },
+  {
+    "word": "aya",
+    "start": 91.36,
+    "end": 91.36
+  },
+  {
+    "word": "nai",
+    "start": 91.36,
+    "end": 92.12
+  },
+  {
+    "word": "jf",
+    "start": 92.12,
+    "end": 92.12
+  },
+  {
+    "word": "kisi",
+    "start": 92.12,
+    "end": 92.12
+  },
+  {
+    "word": "aya",
+    "start": 92.12,
+    "end": 92.44
+  },
+  {
+    "word": "Yahasaval",
+    "start": 93.34,
+    "end": 94.18
+  },
+  {
+    "word": "kredi",
+    "start": 94.18,
+    "end": 94.56
+  },
+  {
+    "word": "bility",
+    "start": 94.56,
+    "end": 95.0
+  },
+  {
+    "word": "and",
+    "start": 95.0,
+    "end": 95.28
+  },
+  {
+    "word": "disclosure",
+    "start": 95.28,
+    "end": 95.72
+  },
+  {
+    "word": "kaa",
+    "start": 95.72,
+    "end": 96.5
+  },
+  {
+    "word": "hai",
+    "start": 96.5,
+    "end": 96.5
+  },
+  {
+    "word": "proven",
+    "start": 96.5,
+    "end": 96.96
+  },
+  {
+    "word": "murder",
+    "start": 96.96,
+    "end": 97.46
+  },
+  {
+    "word": "conspiracy",
+    "start": 97.46,
+    "end": 97.92
+  },
+  {
+    "word": "kaneheen",
+    "start": 97.92,
+    "end": 98.9
+  },
+  {
+    "word": "isiliya",
+    "start": 99.74,
+    "end": 100.32
+  },
+  {
+    "word": "task",
+    "start": 100.32,
+    "end": 100.62
+  },
+  {
+    "word": "force's",
+    "start": 100.62,
+    "end": 101.2
+  },
+  {
+    "word": "recommendation",
+    "start": 101.2,
+    "end": 101.74
+  },
+  {
+    "word": "CD",
+    "start": 101.74,
+    "end": 102.36
+  },
+  {
+    "word": "-hehe",
+    "start": 102.36,
+    "end": 103.0
+  },
+  {
+    "word": "Congress",
+    "start": 103.0,
+    "end": 103.34
+  },
+  {
+    "word": "co",
+    "start": 103.34,
+    "end": 103.7
+  },
+  {
+    "word": "-CIA",
+    "start": 103.7,
+    "end": 104.18
+  },
+  {
+    "word": "co",
+    "start": 104.18,
+    "end": 104.34
+  },
+  {
+    "word": "-rebuuk",
+    "start": 104.34,
+    "end": 104.74
+  },
+  {
+    "word": "karnacha",
+    "start": 104.74,
+    "end": 105.24
+  },
+  {
+    "word": "hihe",
+    "start": 105.24,
+    "end": 105.9
+  },
+  {
+    "word": "Mutlub",
+    "start": 106.54,
+    "end": 106.96
+  },
+  {
+    "word": "update",
+    "start": 106.96,
+    "end": 107.46
+  },
+  {
+    "word": "syrf",
+    "start": 107.46,
+    "end": 108.1
+  },
+  {
+    "word": "Oswald",
+    "start": 108.1,
+    "end": 108.6
+  },
+  {
+    "word": "par",
+    "start": 108.6,
+    "end": 108.88
+  },
+  {
+    "word": "nahi",
+    "start": 108.88,
+    "end": 109.24
+  },
+  {
+    "word": "balki",
+    "start": 109.24,
+    "end": 109.8
+  },
+  {
+    "word": "records,",
+    "start": 109.8,
+    "end": 110.32
+  },
+  {
+    "word": "transparency",
+    "start": 110.78,
+    "end": 111.16
+  },
+  {
+    "word": "and",
+    "start": 111.16,
+    "end": 111.92
+  },
+  {
+    "word": "public",
+    "start": 111.92,
+    "end": 112.34
+  },
+  {
+    "word": "trust",
+    "start": 112.34,
+    "end": 112.66
+  },
+  {
+    "word": "par",
+    "start": 112.66,
+    "end": 112.96
+  },
+  {
+    "word": "bhehe",
+    "start": 112.96,
+    "end": 113.34
+  }
+]
