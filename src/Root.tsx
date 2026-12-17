@@ -7,6 +7,7 @@ import { timelineDuration } from "./documentary/Documentary";
 import { UntoldStoryDemo, UNTOLD_STORY_DEMO } from "./documentary/compositions/UntoldStoryDemo";
 import { LeadMasksDocumentary, LEAD_MASKS_DOCUMENTARY } from "./documentary/compositions/LeadMasksDocumentary";
 import { LeadMasksDocumentaryVertical, LEAD_MASKS_DOCUMENTARY_VERTICAL } from "./documentary/compositions/LeadMasksDocumentaryVertical";
+import { CiaJfkOswaldVertical, getCiaJfkDuration } from "./documentary/compositions/CiaJfkOswaldVertical";
 
 export const Root: React.FC = () => (
   <>
@@ -58,6 +59,24 @@ export const Root: React.FC = () => (
         fps={FPS}
         durationInFrames={timelineDuration(LEAD_MASKS_DOCUMENTARY_VERTICAL)}
         defaultProps={{}}
+      />
+      <Composition
+        id="CiaJfkOswaldVertical"
+        component={CiaJfkOswaldVertical}
+        width={WIDTH}
+        height={HEIGHT}
+        fps={FPS}
+        durationInFrames={getCiaJfkDuration("hinglish")}
+        defaultProps={{ lang: "hinglish" }}
+      />
+      <Composition
+        id="CiaJfkOswaldVerticalEn"
+        component={CiaJfkOswaldVertical}
+        width={WIDTH}
+        height={HEIGHT}
+        fps={FPS}
+        durationInFrames={getCiaJfkDuration("en")}
+        defaultProps={{ lang: "en" }}
       />
     </Folder>
     <Folder name="Dev">

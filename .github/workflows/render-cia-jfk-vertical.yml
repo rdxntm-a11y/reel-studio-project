@@ -1,0 +1,86 @@
+name: Render CIA JFK Oswald Vertical
+
+on:
+  workflow_dispatch:
+    inputs:
+      composition:
+        description: Composition to render
+        required: false
+        default: CiaJfkOswaldVertical
+        type: choice
+        options:
+          - CiaJfkOswaldVertical
+          - CiaJfkOswaldVerticalEn
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    env:
+      COMPOSITION: ${{ inputs.composition || 'CiaJfkOswaldVertical' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Pre-render asset guard
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "$COMPOSITION" in
+            CiaJfkOswaldVertical|CiaJfkOswaldVerticalEn) ;;
+            *)
+              echo "Unsupported composition: $COMPOSITION"
+              exit 1
+              ;;
+          esac
+
+          missing=0
+          for f in \
+            public/reels/cia-jfk-oswald-coverup/media/JFK_limousine.png \
+            public/reels/cia-jfk-oswald-coverup/media/John_F_Kennedy_White_House_color_photo_portrait.jpg \
+            public/reels/cia-jfk-oswald-coverup/media/Lee_Harvey_Oswald-USMC.jpg \
+            public/reels/cia-jfk-oswald-coverup/media/Lee_Harvey_Oswald_arrest_card_1963.jpg \
+            public/reels/cia-jfk-oswald-coverup/media/Texas_School_Book_Depository_from_Houston_Street,_CE360.jpg \
+            public/reels/cia-jfk-oswald-coverup/media/Warren_commission_cover.jpg
+          do
+            if [ ! -f "$f" ]; then
+              echo "Missing required media: $f"
+              missing=1
+            fi
+          done
+
+          if [ "$COMPOSITION" = "CiaJfkOswaldVertical" ]; then
+            for f in \
+              public/reels/cia-jfk-oswald-coverup-hinglish/vo.wav \
+              public/reels/cia-jfk-oswald-coverup-hinglish/captions.words.json
+            do
+              if [ ! -f "$f" ]; then
+                echo "Missing required Hinglish asset: $f"
+                missing=1
+              fi
+            done
+          fi
+
+          if [ "$missing" -ne 0 ]; then
+            exit 1
+          fi
+
+          echo "Pre-render guard OK for $COMPOSITION"
+
+      - name: Render composition
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          npx remotion render src/index.ts "$COMPOSITION" "out/${COMPOSITION}.mp4"
+
+      - name: Upload video
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.COMPOSITION }}
+          path: out/${{ env.COMPOSITION }}.mp4
