@@ -8,6 +8,7 @@ import { UntoldStoryDemo, UNTOLD_STORY_DEMO } from "./documentary/compositions/U
 import { LeadMasksDocumentary, LEAD_MASKS_DOCUMENTARY } from "./documentary/compositions/LeadMasksDocumentary";
 import { LeadMasksDocumentaryVertical, LEAD_MASKS_DOCUMENTARY_VERTICAL } from "./documentary/compositions/LeadMasksDocumentaryVertical";
 import { CiaJfkOswaldVertical, getCiaJfkDuration } from "./documentary/compositions/CiaJfkOswaldVertical";
+import { U2PowersVertical, U2_POWERS_DURATION } from "./documentary/compositions/U2PowersVertical";
 
 export const Root: React.FC = () => (
   <>
@@ -77,6 +78,15 @@ export const Root: React.FC = () => (
         fps={FPS}
         durationInFrames={getCiaJfkDuration("en")}
         defaultProps={{ lang: "en" }}
+      />
+      <Composition
+        id="U2PowersVertical"
+        component={U2PowersVertical}
+        width={WIDTH}
+        height={HEIGHT}
+        fps={FPS}
+        durationInFrames={U2_POWERS_DURATION}
+        defaultProps={{ probe: false, debugSafeZones: false }}
       />
     </Folder>
     <Folder name="Dev">

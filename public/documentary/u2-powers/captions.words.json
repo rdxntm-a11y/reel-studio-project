@@ -1,0 +1,712 @@
+[
+  {
+    "word": "25",
+    "start": 0.0,
+    "end": 0.169
+  },
+  {
+    "word": "April",
+    "start": 0.169,
+    "end": 0.507
+  },
+  {
+    "word": "1960",
+    "start": 0.507,
+    "end": 0.789
+  },
+  {
+    "word": "ka",
+    "start": 0.789,
+    "end": 0.958
+  },
+  {
+    "word": "Top",
+    "start": 0.958,
+    "end": 1.183
+  },
+  {
+    "word": "Secret",
+    "start": 1.183,
+    "end": 1.577
+  },
+  {
+    "word": "memo",
+    "start": 1.577,
+    "end": 1.859
+  },
+  {
+    "word": "clear",
+    "start": 1.859,
+    "end": 2.197
+  },
+  {
+    "word": "tha.",
+    "start": 2.197,
+    "end": 2.478
+  },
+  {
+    "word": "Aakhiri",
+    "start": 2.478,
+    "end": 2.929
+  },
+  {
+    "word": "U-2",
+    "start": 2.929,
+    "end": 3.154
+  },
+  {
+    "word": "flight",
+    "start": 3.154,
+    "end": 3.549
+  },
+  {
+    "word": "1",
+    "start": 3.549,
+    "end": 3.661
+  },
+  {
+    "word": "May",
+    "start": 3.661,
+    "end": 3.887
+  },
+  {
+    "word": "se",
+    "start": 3.887,
+    "end": 4.056
+  },
+  {
+    "word": "pehle",
+    "start": 4.056,
+    "end": 4.394
+  },
+  {
+    "word": "karni",
+    "start": 4.394,
+    "end": 4.732
+  },
+  {
+    "word": "thi,",
+    "start": 4.732,
+    "end": 5.013
+  },
+  {
+    "word": "uske",
+    "start": 5.013,
+    "end": 5.295
+  },
+  {
+    "word": "baad",
+    "start": 5.295,
+    "end": 5.576
+  },
+  {
+    "word": "nahi.",
+    "start": 5.576,
+    "end": 5.914
+  },
+  {
+    "word": "1",
+    "start": 5.914,
+    "end": 6.027
+  },
+  {
+    "word": "May",
+    "start": 6.027,
+    "end": 6.252
+  },
+  {
+    "word": "1960",
+    "start": 6.252,
+    "end": 6.534
+  },
+  {
+    "word": "ko",
+    "start": 6.534,
+    "end": 6.703
+  },
+  {
+    "word": "Peshawar",
+    "start": 6.703,
+    "end": 7.21
+  },
+  {
+    "word": "se",
+    "start": 7.21,
+    "end": 7.379
+  },
+  {
+    "word": "CIA",
+    "start": 7.379,
+    "end": 7.604
+  },
+  {
+    "word": "pilot",
+    "start": 7.604,
+    "end": 7.942
+  },
+  {
+    "word": "Francis",
+    "start": 7.942,
+    "end": 8.393
+  },
+  {
+    "word": "Gary",
+    "start": 8.393,
+    "end": 8.675
+  },
+  {
+    "word": "Powers",
+    "start": 8.675,
+    "end": 9.069
+  },
+  {
+    "word": "Operation",
+    "start": 9.069,
+    "end": 9.632
+  },
+  {
+    "word": "Grand",
+    "start": 9.632,
+    "end": 9.97
+  },
+  {
+    "word": "Slam",
+    "start": 9.97,
+    "end": 10.252
+  },
+  {
+    "word": "par",
+    "start": 10.252,
+    "end": 10.477
+  },
+  {
+    "word": "uda.",
+    "start": 10.477,
+    "end": 10.759
+  },
+  {
+    "word": "Soviet",
+    "start": 10.759,
+    "end": 11.153
+  },
+  {
+    "word": "air",
+    "start": 11.153,
+    "end": 11.378
+  },
+  {
+    "word": "defence",
+    "start": 11.378,
+    "end": 11.829
+  },
+  {
+    "word": "ne",
+    "start": 11.829,
+    "end": 11.998
+  },
+  {
+    "word": "U-2",
+    "start": 11.998,
+    "end": 12.223
+  },
+  {
+    "word": "shoot",
+    "start": 12.223,
+    "end": 12.561
+  },
+  {
+    "word": "down",
+    "start": 12.561,
+    "end": 12.843
+  },
+  {
+    "word": "kar",
+    "start": 12.843,
+    "end": 13.068
+  },
+  {
+    "word": "diya.",
+    "start": 13.068,
+    "end": 13.406
+  },
+  {
+    "word": "Powers",
+    "start": 13.406,
+    "end": 13.8
+  },
+  {
+    "word": "parachute",
+    "start": 13.8,
+    "end": 14.864
+  },
+  {
+    "word": "se",
+    "start": 14.864,
+    "end": 15.033
+  },
+  {
+    "word": "bacha,",
+    "start": 15.033,
+    "end": 15.428
+  },
+  {
+    "word": "lekin",
+    "start": 15.428,
+    "end": 15.765
+  },
+  {
+    "word": "zinda",
+    "start": 15.765,
+    "end": 16.103
+  },
+  {
+    "word": "pakda",
+    "start": 16.103,
+    "end": 16.441
+  },
+  {
+    "word": "gaya.",
+    "start": 16.441,
+    "end": 16.779
+  },
+  {
+    "word": "Washington",
+    "start": 16.779,
+    "end": 17.98
+  },
+  {
+    "word": "ne",
+    "start": 17.98,
+    "end": 18.149
+  },
+  {
+    "word": "cover",
+    "start": 18.149,
+    "end": 18.487
+  },
+  {
+    "word": "story",
+    "start": 18.487,
+    "end": 18.825
+  },
+  {
+    "word": "di:",
+    "start": 18.825,
+    "end": 19.322
+  },
+  {
+    "word": "NASA",
+    "start": 19.322,
+    "end": 19.603
+  },
+  {
+    "word": "weather",
+    "start": 19.603,
+    "end": 20.054
+  },
+  {
+    "word": "plane",
+    "start": 20.054,
+    "end": 20.839
+  },
+  {
+    "word": "off",
+    "start": 20.839,
+    "end": 21.064
+  },
+  {
+    "word": "course",
+    "start": 21.064,
+    "end": 21.458
+  },
+  {
+    "word": "gaya.",
+    "start": 21.458,
+    "end": 21.796
+  },
+  {
+    "word": "Magar",
+    "start": 21.796,
+    "end": 22.417
+  },
+  {
+    "word": "25",
+    "start": 22.417,
+    "end": 22.586
+  },
+  {
+    "word": "April",
+    "start": 22.586,
+    "end": 22.924
+  },
+  {
+    "word": "ka",
+    "start": 22.924,
+    "end": 23.093
+  },
+  {
+    "word": "White",
+    "start": 23.093,
+    "end": 23.431
+  },
+  {
+    "word": "House",
+    "start": 23.431,
+    "end": 23.769
+  },
+  {
+    "word": "memo",
+    "start": 23.769,
+    "end": 24.051
+  },
+  {
+    "word": "pehle",
+    "start": 24.051,
+    "end": 24.885
+  },
+  {
+    "word": "hi",
+    "start": 24.885,
+    "end": 25.054
+  },
+  {
+    "word": "ek",
+    "start": 25.054,
+    "end": 25.223
+  },
+  {
+    "word": "aakhiri",
+    "start": 25.223,
+    "end": 25.674
+  },
+  {
+    "word": "secret",
+    "start": 25.674,
+    "end": 26.068
+  },
+  {
+    "word": "operation",
+    "start": 26.068,
+    "end": 26.631
+  },
+  {
+    "word": "approve",
+    "start": 26.631,
+    "end": 27.441
+  },
+  {
+    "word": "kar",
+    "start": 27.441,
+    "end": 27.666
+  },
+  {
+    "word": "chuka",
+    "start": 27.666,
+    "end": 28.004
+  },
+  {
+    "word": "tha.",
+    "start": 28.004,
+    "end": 28.286
+  },
+  {
+    "word": "Moscow",
+    "start": 28.286,
+    "end": 28.68
+  },
+  {
+    "word": "ne",
+    "start": 28.68,
+    "end": 28.849
+  },
+  {
+    "word": "Powers",
+    "start": 28.849,
+    "end": 29.243
+  },
+  {
+    "word": "aur",
+    "start": 29.243,
+    "end": 29.469
+  },
+  {
+    "word": "U-2",
+    "start": 29.469,
+    "end": 29.694
+  },
+  {
+    "word": "ke",
+    "start": 29.694,
+    "end": 29.863
+  },
+  {
+    "word": "surveillance",
+    "start": 29.863,
+    "end": 31.178
+  },
+  {
+    "word": "parts",
+    "start": 31.178,
+    "end": 31.516
+  },
+  {
+    "word": "duniya",
+    "start": 31.516,
+    "end": 31.911
+  },
+  {
+    "word": "ke",
+    "start": 31.911,
+    "end": 32.08
+  },
+  {
+    "word": "saamne",
+    "start": 32.08,
+    "end": 32.474
+  },
+  {
+    "word": "rakh",
+    "start": 32.474,
+    "end": 32.755
+  },
+  {
+    "word": "diye.",
+    "start": 32.755,
+    "end": 33.093
+  },
+  {
+    "word": "Cover",
+    "start": 33.093,
+    "end": 33.431
+  },
+  {
+    "word": "story",
+    "start": 33.431,
+    "end": 33.769
+  },
+  {
+    "word": "khatam.",
+    "start": 33.769,
+    "end": 34.22
+  },
+  {
+    "word": "Moscow",
+    "start": 34.22,
+    "end": 34.614
+  },
+  {
+    "word": "mein",
+    "start": 34.614,
+    "end": 35.515
+  },
+  {
+    "word": "espionage",
+    "start": 35.515,
+    "end": 36.079
+  },
+  {
+    "word": "case",
+    "start": 36.079,
+    "end": 36.85
+  },
+  {
+    "word": "chala.",
+    "start": 36.85,
+    "end": 37.244
+  },
+  {
+    "word": "Faisla:",
+    "start": 37.244,
+    "end": 37.695
+  },
+  {
+    "word": "3",
+    "start": 37.695,
+    "end": 37.807
+  },
+  {
+    "word": "saal",
+    "start": 37.807,
+    "end": 38.089
+  },
+  {
+    "word": "jail,",
+    "start": 38.089,
+    "end": 38.861
+  },
+  {
+    "word": "7",
+    "start": 38.861,
+    "end": 39.402
+  },
+  {
+    "word": "saal",
+    "start": 39.402,
+    "end": 39.684
+  },
+  {
+    "word": "hard",
+    "start": 39.684,
+    "end": 39.966
+  },
+  {
+    "word": "labor.",
+    "start": 39.966,
+    "end": 40.728
+  },
+  {
+    "word": "10",
+    "start": 40.728,
+    "end": 40.897
+  },
+  {
+    "word": "February",
+    "start": 40.897,
+    "end": 41.404
+  },
+  {
+    "word": "1962",
+    "start": 41.404,
+    "end": 42.309
+  },
+  {
+    "word": "ko",
+    "start": 42.309,
+    "end": 42.478
+  },
+  {
+    "word": "Glienicke",
+    "start": 42.478,
+    "end": 43.041
+  },
+  {
+    "word": "Bridge",
+    "start": 43.041,
+    "end": 43.435
+  },
+  {
+    "word": "par",
+    "start": 43.435,
+    "end": 43.661
+  },
+  {
+    "word": "spy",
+    "start": 43.661,
+    "end": 44.146
+  },
+  {
+    "word": "swap",
+    "start": 44.146,
+    "end": 44.427
+  },
+  {
+    "word": "hua.",
+    "start": 44.427,
+    "end": 44.709
+  },
+  {
+    "word": "Powers",
+    "start": 44.709,
+    "end": 45.103
+  },
+  {
+    "word": "ko",
+    "start": 45.103,
+    "end": 45.272
+  },
+  {
+    "word": "Soviet",
+    "start": 45.272,
+    "end": 45.666
+  },
+  {
+    "word": "spy",
+    "start": 45.666,
+    "end": 46.805
+  },
+  {
+    "word": "Rudolf",
+    "start": 46.805,
+    "end": 47.2
+  },
+  {
+    "word": "Abel",
+    "start": 47.2,
+    "end": 47.481
+  },
+  {
+    "word": "ke",
+    "start": 47.481,
+    "end": 47.65
+  },
+  {
+    "word": "badle",
+    "start": 47.65,
+    "end": 47.988
+  },
+  {
+    "word": "chhod",
+    "start": 47.988,
+    "end": 48.326
+  },
+  {
+    "word": "diya",
+    "start": 48.326,
+    "end": 48.608
+  },
+  {
+    "word": "gaya.",
+    "start": 48.608,
+    "end": 48.946
+  },
+  {
+    "word": "Ek",
+    "start": 48.946,
+    "end": 49.115
+  },
+  {
+    "word": "secret",
+    "start": 49.115,
+    "end": 50.258
+  },
+  {
+    "word": "mission,",
+    "start": 50.258,
+    "end": 50.765
+  },
+  {
+    "word": "ek",
+    "start": 50.765,
+    "end": 50.934
+  },
+  {
+    "word": "jhooth,",
+    "start": 50.934,
+    "end": 51.745
+  },
+  {
+    "word": "ek",
+    "start": 51.745,
+    "end": 51.914
+  },
+  {
+    "word": "Cold",
+    "start": 51.914,
+    "end": 52.63
+  },
+  {
+    "word": "War",
+    "start": 52.63,
+    "end": 52.855
+  },
+  {
+    "word": "spy",
+    "start": 52.855,
+    "end": 53.081
+  },
+  {
+    "word": "exchange.",
+    "start": 53.081,
+    "end": 53.644
+  }
+]

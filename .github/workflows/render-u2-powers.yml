@@ -1,0 +1,209 @@
+name: Render U2PowersVertical
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install ffmpeg and Remotion Chromium libraries
+        run: |
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          sudo apt-get update && sudo apt-get install -y libnss3 libdbus-1-3 libatk1.0-0 libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libgbm-dev libcups2 libcairo2 libpango-1.0-0 libatk-bridge2.0-0
+
+      - name: Ensure Remotion browser
+        run: npx remotion browser ensure
+
+      - name: Render raw MP4
+        run: |
+          mkdir -p out/u2-powers
+          npx remotion render U2PowersVertical out/u2-powers/U2PowersVertical_raw.mp4 --codec=h264 --crf=18 --image-format=jpeg --log=info
+
+      - name: Two-pass loudnorm
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import subprocess
+
+          raw = "out/u2-powers/U2PowersVertical_raw.mp4"
+          final = "out/u2-powers/U2PowersVertical.mp4"
+          summary_path = os.environ["GITHUB_STEP_SUMMARY"]
+          loudnorm_settings = "I=-14:TP=-1.5:LRA=11"
+
+          pass1 = subprocess.run(
+              [
+                  "ffmpeg",
+                  "-nostats",
+                  "-i",
+                  raw,
+                  "-af",
+                  f"loudnorm={loudnorm_settings}:print_format=json",
+                  "-f",
+                  "null",
+                  "-",
+              ],
+              stdout=subprocess.PIPE,
+              stderr=subprocess.PIPE,
+              text=True,
+          )
+          if pass1.returncode != 0:
+              print(pass1.stderr)
+              raise SystemExit(pass1.returncode)
+
+          start = pass1.stderr.rfind("{")
+          end = pass1.stderr.rfind("}") + 1
+          if start == -1 or end == 0:
+              raise SystemExit("Could not extract loudnorm pass 1 JSON")
+
+          measured = json.loads(pass1.stderr[start:end])
+          print("loudnorm pass 1:", json.dumps(measured))
+
+          required = ("input_i", "input_tp", "input_lra", "input_thresh", "target_offset")
+          missing = [key for key in required if key not in measured]
+          if missing:
+              raise SystemExit(f"loudnorm pass 1 JSON missing: {', '.join(missing)}")
+
+          pass2_filter = (
+              f"loudnorm={loudnorm_settings}:linear=true:"
+              f"measured_I={measured['input_i']}:"
+              f"measured_TP={measured['input_tp']}:"
+              f"measured_LRA={measured['input_lra']}:"
+              f"measured_thresh={measured['input_thresh']}:"
+              f"offset={measured['target_offset']}:"
+              "print_format=json"
+          )
+
+          pass2 = subprocess.run(
+              [
+                  "ffmpeg",
+                  "-y",
+                  "-nostats",
+                  "-i",
+                  raw,
+                  "-af",
+                  pass2_filter,
+                  "-c:v",
+                  "copy",
+                  "-ar",
+                  "44100",
+                  "-c:a",
+                  "aac",
+                  "-b:a",
+                  "192k",
+                  "-movflags",
+                  "+faststart",
+                  final,
+              ],
+              stdout=subprocess.PIPE,
+              stderr=subprocess.PIPE,
+              text=True,
+          )
+          if pass2.returncode != 0:
+              print(pass2.stderr)
+              raise SystemExit(pass2.returncode)
+
+          p2_start = pass2.stderr.rfind("{")
+          p2_end = pass2.stderr.rfind("}") + 1
+          if p2_start == -1 or p2_end == 0:
+              raise SystemExit("Could not extract loudnorm pass 2 JSON")
+
+          p2_meta = json.loads(pass2.stderr[p2_start:p2_end])
+          print("loudnorm pass 2:", json.dumps(p2_meta))
+
+          with open(summary_path, "a", encoding="utf-8") as summary:
+              summary.write("## U2PowersVertical render verification\n\n")
+              summary.write("### Normalization\n")
+              summary.write(f"- normalization_type: {p2_meta.get('normalization_type', 'unknown')}\n")
+              summary.write(f"- measured_I: {measured['input_i']}\n")
+              summary.write(f"- measured_TP: {measured['input_tp']}\n")
+              summary.write(f"- measured_LRA: {measured['input_lra']}\n")
+              summary.write(f"- measured_thresh: {measured['input_thresh']}\n")
+              summary.write(f"- target_offset: {measured['target_offset']}\n\n")
+          PY
+
+      - name: Verify final MP4
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import subprocess
+
+          final = "out/u2-powers/U2PowersVertical.mp4"
+          summary_path = os.environ["GITHUB_STEP_SUMMARY"]
+
+          probe = subprocess.run(
+              ["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", final],
+              stdout=subprocess.PIPE,
+              stderr=subprocess.PIPE,
+              text=True,
+          )
+          if probe.returncode != 0:
+              print(probe.stderr)
+              raise SystemExit(probe.returncode)
+
+          data = json.loads(probe.stdout)
+          video = next(stream for stream in data["streams"] if stream["codec_type"] == "video")
+          audio = next(stream for stream in data["streams"] if stream["codec_type"] == "audio")
+
+          ffprobe_summary = "\n".join(
+              [
+                  f"Resolution: {video['width']}x{video['height']}",
+                  f"FPS: {video.get('avg_frame_rate') or video.get('r_frame_rate')}",
+                  f"Duration: {data['format']['duration']}",
+                  f"Video codec: {video['codec_name']}",
+                  f"Audio codec: {audio['codec_name']}",
+                  f"Audio sample rate: {audio.get('sample_rate')}",
+                  f"Audio channels: {audio.get('channels')}",
+              ]
+          )
+
+          loudness = subprocess.run(
+              ["ffmpeg", "-nostats", "-i", final, "-af", "ebur128=peak=true", "-f", "null", "-"],
+              stdout=subprocess.PIPE,
+              stderr=subprocess.PIPE,
+              text=True,
+          )
+          if loudness.returncode != 0:
+              print(loudness.stderr)
+              raise SystemExit(loudness.returncode)
+
+          marker = loudness.stderr.rfind("Summary:")
+          ebur128_summary = loudness.stderr[marker:] if marker != -1 else loudness.stderr[-4000:]
+
+          with open(summary_path, "a", encoding="utf-8") as summary:
+              summary.write("### ffprobe\n")
+              summary.write("```text\n")
+              summary.write(ffprobe_summary)
+              summary.write("\n```\n\n")
+              summary.write("### ebur128\n")
+              summary.write("```text\n")
+              summary.write(ebur128_summary.strip())
+              summary.write("\n```\n")
+          PY
+
+      - name: Upload final MP4
+        uses: actions/upload-artifact@v7
+        with:
+          path: out/u2-powers/U2PowersVertical.mp4
+          archive: false
+          retention-days: 7
+          if-no-files-found: error

@@ -1,0 +1,8 @@
+{
+  "method": "deterministic_silencedetect_proportional_v1 (no local whisper model; ffmpeg silencedetect -30dB d=0.25 + proportional word spread over speech intervals; scene boundaries snapped to speech gaps; total 54.06s VO + 2.5s silent end hold)",
+  "source": "projects/u2-powers/script/voice.txt",
+  "audio": "public/documentary/u2-powers/vo.wav",
+  "word_count": 142,
+  "duration_sec": 54.06,
+  "notes": "Deterministic fallback; no WhisperX/whisper installed in repo venv."
+}
