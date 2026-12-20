@@ -98,6 +98,83 @@ const VerdictBanner: React.FC<{ theme: DocTheme; frame: number; at: number; x: n
   );
 };
 
+const HookOverlay: React.FC<{ theme: DocTheme; frame: number }> = ({ theme, frame }) => {
+  const opacity = interpolate(frame, [0, 8, 58, 75], [0, 1, 1, 0], { ...CLAMP, easing: EASE_OUT });
+  const y = interpolate(frame, [0, 12], [16, 0], { ...CLAMP, easing: EASE_OUT });
+  if (frame > 75) return null;
+  return (
+    <div
+      data-doc-el="hook-overlay"
+      style={{
+        position: "absolute",
+        left: -20,
+        top: 280,
+        width: 940,
+        opacity,
+        transform: `translateY(${y.toFixed(1)}px)`,
+        zIndex: 30,
+        pointerEvents: "none",
+      }}
+    >
+      <div
+        style={{
+          padding: "22px 24px 20px",
+          background: "rgba(10,10,12,0.92)",
+          border: `2px solid ${alpha(theme.color.danger, 0.9)}`,
+          borderLeft: `8px solid ${theme.color.accent}`,
+          boxShadow: `0 18px 48px ${alpha(theme.color.void, 0.75)}`,
+        }}
+      >
+        <div style={{ fontFamily: theme.font.type, fontSize: 18, letterSpacing: 4, color: theme.color.danger, marginBottom: 10 }}>
+          TOP SECRET DEADLINE
+        </div>
+        <div style={{ fontFamily: theme.font.display, fontSize: 58, lineHeight: 0.98, fontWeight: 800, color: theme.color.text }}>
+          1 MAY KE BAAD MANA THA.
+        </div>
+        <div style={{ marginTop: 12, fontFamily: theme.font.type, fontSize: 20, letterSpacing: 3, color: theme.color.accent }}>
+          AAKHIRI U-2 FLIGHT
+        </div>
+      </div>
+    </div>
+  );
+};
+
+const CtaCard: React.FC<{ theme: DocTheme; frame: number }> = ({ theme, frame }) => {
+  const p = rise(frame, 10, 16);
+  return (
+    <div
+      data-doc-el="cta"
+      style={{
+        position: "absolute",
+        left: 0,
+        top: 980,
+        width: 900,
+        opacity: p,
+        transform: `translateY(${((1 - p) * 14).toFixed(1)}px)`,
+        zIndex: 20,
+      }}
+    >
+      <div
+        style={{
+          padding: "18px 22px",
+          background: "rgba(10,10,12,0.88)",
+          border: `1px solid ${alpha(theme.color.accent, 0.55)}`,
+          borderTop: `3px solid ${theme.color.accent}`,
+          textAlign: "center",
+          boxShadow: `0 12px 30px ${alpha(theme.color.void, 0.5)}`,
+        }}
+      >
+        <div style={{ fontFamily: theme.font.display, fontSize: 34, lineHeight: 1.15, fontWeight: 800, color: theme.color.text, letterSpacing: 0.5 }}>
+          AISI REAL SPY FILES KE LIYE FOLLOW KARO
+        </div>
+        <div style={{ marginTop: 10, fontFamily: theme.font.type, fontSize: 16, lineHeight: 1.4, letterSpacing: 2.2, color: theme.color.accent }}>
+          AGLA COLD WAR CASE KAUNSA? COMMENT KARO
+        </div>
+      </div>
+    </div>
+  );
+};
+
 const EndCard: React.FC<{ theme: DocTheme; frame: number }> = ({ theme, frame }) => {
   const p = rise(frame, 8, 18);
   return (
@@ -172,6 +249,7 @@ export const U2SceneCard: SceneComponent = ({ scene, timeline, theme, localFrame
 
       {s.sceneId === "scn_001" && (
         <>
+          <HookOverlay theme={theme} frame={frame} />
           <MemoQuote theme={theme} frame={frame} at={18} x={0} y={300} w={900} />
           <PhotoCard src={v.tertiary!} x={0} y={470} w={430} h={360} frame={frame} duration={duration} label={v.tertiaryLabel} credit={v.tertiaryCredit} theme={theme} fit="contain" revealAt={28} pad={8} labelSize={16} />
           <PhotoCard src={v.secondary!} x={470} y={470} w={430} h={360} frame={frame} duration={duration} label={v.secondaryLabel} credit={v.secondaryCredit} theme={theme} fit="contain" tone="doc" revealAt={36} pad={8} labelSize={16} />
@@ -233,12 +311,13 @@ export const U2SceneCard: SceneComponent = ({ scene, timeline, theme, localFrame
 
       {s.sceneId === "scn_008" && (
         <>
-          <PhotoCard src={v.primary} x={120} y={290} w={660} h={430} frame={frame} duration={duration} label={undefined} credit={v.primaryCredit} theme={theme} fit="cover" />
-          <LabelPill text={v.primaryLabel!} theme={theme} frame={frame} at={6} x={120} y={726} w={660} tone="neutral" align="center" />
-          <div data-doc-el="endhold" style={{ position: "absolute", left: 0, right: 0, top: 800, textAlign: "center", opacity: rise(frame, 4, 12) }}>
-            <div style={{ fontFamily: theme.font.display, fontSize: 56, color: theme.color.text, fontWeight: 800, lineHeight: 1.1 }}>FRANCIS GARY POWERS</div>
-            <div style={{ fontFamily: theme.font.type, fontSize: 24, color: theme.color.accent, letterSpacing: 4, marginTop: 10 }}>U-2 INCIDENT / 1 MAY 1960</div>
+          <PhotoCard src={v.primary} x={120} y={290} w={660} h={410} frame={frame} duration={duration} label={undefined} credit={v.primaryCredit} theme={theme} fit="cover" />
+          <LabelPill text={v.primaryLabel!} theme={theme} frame={frame} at={6} x={120} y={706} w={660} tone="neutral" align="center" />
+          <div data-doc-el="endhold" style={{ position: "absolute", left: 0, right: 0, top: 780, textAlign: "center", opacity: rise(frame, 4, 12) }}>
+            <div style={{ fontFamily: theme.font.display, fontSize: 52, color: theme.color.text, fontWeight: 800, lineHeight: 1.1 }}>FRANCIS GARY POWERS</div>
+            <div style={{ fontFamily: theme.font.type, fontSize: 22, color: theme.color.accent, letterSpacing: 4, marginTop: 8 }}>U-2 INCIDENT / 1 MAY 1960</div>
           </div>
+          <CtaCard theme={theme} frame={frame} />
         </>
       )}
     </VerticalSceneFrame>

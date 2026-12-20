@@ -21,17 +21,17 @@ export type SceneTiming = {
 };
 
 export const FPS = 30;
-export const TOTAL_FRAMES = 1697; // 56.566...s (54.06 VO + 2.5s hold)
+export const TOTAL_FRAMES = 1742; // 58.066...s (54.06 VO + 4.0s end hold)
 
 export const TIMING: SceneTiming[] = [
-  { scene_id: "scn_001", startSec: 0, endSec: 10.767, durationSec: 10.767, startFrame: 0, endFrame: 323, durationInFrames: 323 },
-  { scene_id: "scn_002", startSec: 10.767, endSec: 16.767, durationSec: 6.0, startFrame: 323, endFrame: 503, durationInFrames: 180 },
+  { scene_id: "scn_001", startSec: 0, endSec: 5.9, durationSec: 5.9, startFrame: 0, endFrame: 177, durationInFrames: 177 },
+  { scene_id: "scn_002", startSec: 5.9, endSec: 16.767, durationSec: 10.867, startFrame: 177, endFrame: 503, durationInFrames: 326 },
   { scene_id: "scn_003", startSec: 16.767, endSec: 28.3, durationSec: 11.533, startFrame: 503, endFrame: 849, durationInFrames: 346 },
   { scene_id: "scn_004", startSec: 28.3, endSec: 34.233, durationSec: 5.933, startFrame: 849, endFrame: 1027, durationInFrames: 178 },
   { scene_id: "scn_005", startSec: 34.233, endSec: 40.733, durationSec: 6.5, startFrame: 1027, endFrame: 1222, durationInFrames: 195 },
   { scene_id: "scn_006", startSec: 40.733, endSec: 48.933, durationSec: 8.2, startFrame: 1222, endFrame: 1468, durationInFrames: 246 },
   { scene_id: "scn_007", startSec: 48.933, endSec: 54.067, durationSec: 5.133, startFrame: 1468, endFrame: 1622, durationInFrames: 154 },
-  { scene_id: "scn_008", startSec: 54.067, endSec: 56.567, durationSec: 2.5, startFrame: 1622, endFrame: 1697, durationInFrames: 75 },
+  { scene_id: "scn_008", startSec: 54.067, endSec: 58.067, durationSec: 4.0, startFrame: 1622, endFrame: 1742, durationInFrames: 120 },
 ];
 
 export type SceneCopy = {
