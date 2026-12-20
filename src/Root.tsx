@@ -9,6 +9,7 @@ import { LeadMasksDocumentary, LEAD_MASKS_DOCUMENTARY } from "./documentary/comp
 import { LeadMasksDocumentaryVertical, LEAD_MASKS_DOCUMENTARY_VERTICAL } from "./documentary/compositions/LeadMasksDocumentaryVertical";
 import { CiaJfkOswaldVertical, getCiaJfkDuration } from "./documentary/compositions/CiaJfkOswaldVertical";
 import { U2PowersVertical, U2_POWERS_DURATION } from "./documentary/compositions/U2PowersVertical";
+import { CyberHookDemo, CYBER_HOOK_DURATION } from "./documentary/compositions/CyberHookDemo";
 
 export const Root: React.FC = () => (
   <>
@@ -87,6 +88,15 @@ export const Root: React.FC = () => (
         fps={FPS}
         durationInFrames={U2_POWERS_DURATION}
         defaultProps={{ probe: false, debugSafeZones: false }}
+      />
+      <Composition
+        id="CyberHookDemo"
+        component={CyberHookDemo}
+        width={WIDTH}
+        height={HEIGHT}
+        fps={FPS}
+        durationInFrames={CYBER_HOOK_DURATION}
+        defaultProps={{}}
       />
     </Folder>
     <Folder name="Dev">
