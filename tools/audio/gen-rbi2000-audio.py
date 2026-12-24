@@ -170,23 +170,23 @@ def make_sfx(kind):
         for i in range(n):
             t = i / SR
             freq = 135 * math.exp(-18 * t) + 48
-            body = math.sin(2 * math.pi * freq * t) * math.exp(-12 * t)
-            crack = math.exp(-140 * t) * 0.7
-            out.append(body + crack + noise[i] * math.exp(-22 * t))
-        return norm(out, 0.95)
+            body = math.sin(2 * math.pi * freq * t) * math.exp(-10.5 * t)
+            crack = math.exp(-140 * t) * 0.9
+            out.append(body + crack + noise[i] * math.exp(-18 * t))
+        return norm(out, 0.98)
     if kind == "sub_hit":
         dur = 1.0
         n = int(SR * dur)
         out = []
         for i in range(n):
             t = i / SR
-            sub = math.sin(2 * math.pi * (62 * math.exp(-2.2 * t) + 34) * t) * math.exp(-3.2 * t)
+            sub = math.sin(2 * math.pi * (62 * math.exp(-2.2 * t) + 34) * t) * math.exp(-3.2 * t) * 1.12
             mid = math.sin(2 * math.pi * 160 * t) * math.exp(-8.0 * t) * 0.45
-            punch = math.sin(2 * math.pi * 95 * t) * math.exp(-18.0 * t) * 0.35
+            punch = math.sin(2 * math.pi * 95 * t) * math.exp(-18.0 * t) * 0.5
             out.append(sub + mid + punch)
-        noise = lowpass(lcg_noise(n, 0.18, 33), 0.03)
+        noise = lowpass(lcg_noise(n, 0.22, 33), 0.03)
         out = [o + noise[i] * math.exp(-10 * i / SR) for i, o in enumerate(out)]
-        return norm(out, 0.95)
+        return norm(out, 0.98)
     if kind == "whoosh":
         dur = 0.45
         n = int(SR * dur)
@@ -317,7 +317,8 @@ def main():
     for cue in SCRIPT["audio_cues"]:
         sfx = make_sfx(cue["type"])
         if sfx:
-            mix_at(bed, sfx, cue["frame"], cue.get("gain", 0.6))
+            punch = 1.06 if cue["type"] in ("stamp", "sub_hit") else 1.0
+            mix_at(bed, sfx, cue["frame"], cue.get("gain", 0.6) * punch)
     apply_silence_drops(bed)
     bed = [clamp(v * 0.94) for v in bed]
 

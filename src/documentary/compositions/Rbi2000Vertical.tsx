@@ -97,9 +97,9 @@ const EvidenceImage: React.FC<{
 const BeatStage: React.FC<{ beat: Beat; frame: number }> = ({ beat, frame }) => {
   const accent = accentFor(beat);
   const span = Math.max(1, beat.to - beat.from);
-  const enter = ease(frame, beat.from, 12, 0, 1);
-  const exitStart = beat.to - 12;
-  const exit = frame >= exitStart ? 1 - (frame - exitStart) / 12 : 1;
+  const enter = ease(frame, beat.from, 8, 0, 1);
+  const exitStart = beat.to - 8;
+  const exit = frame >= exitStart ? 1 - (frame - exitStart) / 8 : 1;
   const outer: CSSProperties = {
     position: "absolute",
     left: SAFE.x,
@@ -251,7 +251,7 @@ const BeatStage: React.FC<{ beat: Beat; frame: number }> = ({ beat, frame }) => 
             </div>
             {suffix ? (
               <div style={{ fontFamily: MONO, fontSize: 28, fontWeight: 700, letterSpacing: 2, color: accent, marginBottom: 10 }}>
-                {suffix.trim().toUpperCase() === "CR" ? "CRORE (CR)" : suffix.trim().toUpperCase()}
+                {suffix.trim().toUpperCase() === "CR" ? "CRORE" : suffix.trim().toUpperCase()}
               </div>
             ) : null}
           </div>
@@ -316,7 +316,7 @@ const BeatStage: React.FC<{ beat: Beat; frame: number }> = ({ beat, frame }) => 
       <Wrap>
         <StampSlam text={beat.headline} frame={frame} at={beat.from + 8} accent={accent} style={{ width: "fit-content" }} />
         <div style={{ marginTop: 30 }}>
-          <TerminalCard label={beat.kicker} text={beat.detail} frame={frame} at={beat.from + 16} cps={16} accent={accent} />
+          <TerminalCard label={beat.kicker} text={beat.detail} frame={frame} at={beat.from + 12} cps={40} accent={accent} />
         </div>
         <div style={{ marginTop: 24 }}>
           <HighlightCard text={beat.stat} frame={frame} at={beat.from + 36} length={48} accent={emerald} />
@@ -360,6 +360,7 @@ const BeatStage: React.FC<{ beat: Beat; frame: number }> = ({ beat, frame }) => 
 
   if (beat.kind === "checklist") {
     const items = beat.items ?? [];
+    const itemFrames = "item_frames" in beat ? beat.item_frames : undefined;
     return (
       <Wrap>
         <div style={{ fontFamily: MONO, fontSize: 22, letterSpacing: 3, textTransform: "uppercase", color: muted }}>{beat.kicker}</div>
@@ -368,7 +369,7 @@ const BeatStage: React.FC<{ beat: Beat; frame: number }> = ({ beat, frame }) => 
         </div>
         <div style={{ marginTop: 32, display: "flex", flexDirection: "column", gap: 20 }}>
           {items.map((item, index) => {
-            const pose = revealPose(frame, sceneScript.fps, beat.from + 24 + index * 40, 30);
+            const pose = revealPose(frame, sceneScript.fps, itemFrames?.[index] ?? beat.from + 24 + index * 40, 30);
             return (
               <div
                 key={item}
