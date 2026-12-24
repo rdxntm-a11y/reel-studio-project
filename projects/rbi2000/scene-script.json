@@ -1,0 +1,586 @@
+{
+  "project_id": "rbi2000",
+  "composition_id": "Rbi2000Vertical",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration_frames": 1950,
+  "mood_flip_frame": 420,
+  "safe": {
+    "x": 60,
+    "width": 840,
+    "watermark_y": 266,
+    "label_y": 322,
+    "stage_y": 392,
+    "rail_y": 1398,
+    "caption_y": 1478,
+    "credit_y": 1524
+  },
+  "beats": [
+    {
+      "id": "hook_panic",
+      "from": 0,
+      "to": 150,
+      "kind": "hook",
+      "kicker": "WHATSAPP FORWARD / VERIFY",
+      "headline": "₹2000 BAND?",
+      "detail": "Panic chal raha hai… sach alag hai",
+      "stat": "WITHDRAWN ≠ BANNED",
+      "stat_label": "",
+      "source_ids": [
+        "rbi_pr_55707"
+      ],
+      "accent": "crimson",
+      "cue_frame": 0,
+      "visual": "obverse",
+      "credit": "RBI · GODL-India"
+    },
+    {
+      "id": "event",
+      "from": 150,
+      "to": 330,
+      "kind": "event",
+      "kicker": "RBI / PRESS RELEASE 2023-2024/257",
+      "headline": "19 MAY 2023",
+      "detail": "RBI ne ₹2000 circulation se withdraw kiya\nClean Note Policy · printing 2018-19 band",
+      "stat": "",
+      "stat_label": "",
+      "source_ids": [
+        "rbi_pr_55707"
+      ],
+      "accent": "crimson",
+      "cue_frame": 150,
+      "visual": "none",
+      "credit": ""
+    },
+    {
+      "id": "twist",
+      "from": 330,
+      "to": 510,
+      "kind": "quote",
+      "kicker": "OFFICIAL WORDING / 19 MAY 2023",
+      "headline": "LEKIN… LEGAL TENDER",
+      "detail": "The banknotes in ₹2000 denomination will continue to be legal tender",
+      "stat": "ABHI BHI VALID",
+      "stat_label": "RBI · 19 MAY 2023",
+      "source_ids": [
+        "rbi_pr_55707"
+      ],
+      "accent": "emerald",
+      "cue_frame": 390,
+      "visual": "hq",
+      "credit": "DesiBoy101 · CC BY 4.0"
+    },
+    {
+      "id": "precedent",
+      "from": 510,
+      "to": 570,
+      "kind": "precedent",
+      "kicker": "RBI PR 30458 / 22 JAN 2014",
+      "headline": "PEHLI BAAR NAHI",
+      "detail": "2005 se pehle ke notes bhi withdraw hue the — aur legal tender rahe",
+      "stat": "22 JAN 2014",
+      "stat_label": "PRE-2005 WITHDRAWAL",
+      "source_ids": [
+        "rbi_pr_30458"
+      ],
+      "accent": "emerald",
+      "cue_frame": 510,
+      "visual": "none",
+      "credit": ""
+    },
+    {
+      "id": "peak_2018",
+      "from": 570,
+      "to": 780,
+      "kind": "counter",
+      "kicker": "DATED DATA / RBI · 19 MAY 2023",
+      "headline": "31 MAR 2018 PEAK",
+      "detail": "37.3% of Notes in Circulation (31 Mar 2018 peak)",
+      "stat": "₹6,72,642 CRORE",
+      "stat_label": "VALUE ON 31 MAR 2018",
+      "source_ids": [
+        "rbi_pr_55707"
+      ],
+      "accent": "crimson",
+      "cue_frame": 600,
+      "visual": "reverse",
+      "credit": "RBI · GODL-India",
+      "counter_from": 0,
+      "counter_to": 672642,
+      "counter_prefix": "₹",
+      "counter_suffix": " cr"
+    },
+    {
+      "id": "drop_2023",
+      "from": 780,
+      "to": 960,
+      "kind": "counter",
+      "kicker": "DATED DATA / RBI · 19 MAY 2023",
+      "headline": "31 MAR 2023",
+      "detail": "10.8% of Notes in Circulation",
+      "stat": "₹3.62 LAKH CRORE",
+      "stat_label": "VALUE ON 31 MAR 2023",
+      "source_ids": [
+        "rbi_pr_55707"
+      ],
+      "accent": "crimson",
+      "cue_frame": 800,
+      "visual": "none",
+      "credit": "",
+      "counter_from": 673000,
+      "counter_to": 362000,
+      "counter_prefix": "₹",
+      "counter_suffix": " cr"
+    },
+    {
+      "id": "pib_may",
+      "from": 960,
+      "to": 1080,
+      "kind": "counter",
+      "kicker": "PIB RAJYA SABHA REPLY / 25 JUL 2023",
+      "headline": "19 MAY 2023",
+      "detail": "177.93 crore notes in circulation",
+      "stat": "₹3.56 LAKH CRORE",
+      "stat_label": "IN CIRCULATION ON 19 MAY 2023",
+      "source_ids": [
+        "pib_1942514"
+      ],
+      "accent": "crimson",
+      "cue_frame": 975,
+      "visual": "none",
+      "credit": "",
+      "counter_from": 0,
+      "counter_to": 356000,
+      "counter_prefix": "₹",
+      "counter_suffix": " cr"
+    },
+    {
+      "id": "pib_jun",
+      "from": 1080,
+      "to": 1230,
+      "kind": "progress",
+      "kicker": "PIB RAJYA SABHA REPLY / 25 JUL 2023",
+      "headline": "30 JUN 2023",
+      "detail": "136.13 crore / ₹2.72 lakh crore returned (19 May–30 Jun 2023)",
+      "stat": "₹0.84 LAKH CRORE",
+      "stat_label": "LEFT ON 30 JUN 2023",
+      "source_ids": [
+        "pib_1942514"
+      ],
+      "accent": "emerald",
+      "cue_frame": 1100,
+      "visual": "none",
+      "credit": "",
+      "progress_from": 0,
+      "progress_to": 0.764,
+      "progress_label": "₹2000 RETURNED (19 MAY–30 JUN 2023)",
+      "progress_note": "76.4% RETURNED (2.72 / 3.56 LAKH CR)"
+    },
+    {
+      "id": "latest_status",
+      "from": 1230,
+      "to": 1410,
+      "kind": "counter",
+      "kicker": "RBI PR 2026-2027/190 / 1 MAY 2026",
+      "headline": "98.47% RETURNED",
+      "detail": "Latest official status as on 30 April 2026",
+      "stat": "₹5,451 CRORE",
+      "stat_label": "LEFT ON 30 APR 2026",
+      "source_ids": [
+        "rbi_pr_62669"
+      ],
+      "accent": "emerald",
+      "cue_frame": 1260,
+      "visual": "hq",
+      "credit": "DesiBoy101 · CC BY 4.0",
+      "counter_from": 356000,
+      "counter_to": 5451,
+      "counter_prefix": "₹",
+      "counter_suffix": " cr"
+    },
+    {
+      "id": "debunk",
+      "from": 1410,
+      "to": 1515,
+      "kind": "stamp",
+      "kicker": "CLAIM CHECK / 1 MAY 2026",
+      "headline": "NO PROOF",
+      "detail": "‘₹2000 ab bekaar hai’ — forward me koi evidence nahi\nRBI: legal tender continues",
+      "stat": "CONTRADICTED BY RBI",
+      "stat_label": "",
+      "source_ids": [
+        "rbi_pr_62669"
+      ],
+      "accent": "crimson",
+      "cue_frame": 1410,
+      "visual": "none",
+      "credit": ""
+    },
+    {
+      "id": "tweet",
+      "from": 1515,
+      "to": 1620,
+      "kind": "tweet",
+      "kicker": "VERIFIED POST / @RBI · 9 JUL 2026",
+      "headline": "19 OFFICES + INDIA POST",
+      "detail": "₹2000 banknotes continue to be legal tender\nExchange at the 19 RBI Issue Offices\nSend via India Post to any RBI Issue Office",
+      "stat": "@RBI · 9 JUL 2026",
+      "stat_label": "",
+      "source_ids": [
+        "x_rbi_2075078294144438691"
+      ],
+      "oembed_file": "projects/rbi2000/oembed/2075078294144438691.json",
+      "accent": "emerald",
+      "cue_frame": 1530,
+      "visual": "none",
+      "credit": ""
+    },
+    {
+      "id": "checklist",
+      "from": 1620,
+      "to": 1845,
+      "kind": "checklist",
+      "kicker": "CURRENT RULE / VERIFIED 9 JUL 2026",
+      "headline": "ABHI KYA KAREIN?",
+      "detail": "",
+      "stat": "",
+      "stat_label": "",
+      "items": [
+        "19 RBI Issue Offices mein exchange",
+        "India Post → RBI Issue Office → bank account credit",
+        "Legal tender — abhi bhi valid"
+      ],
+      "expired_note": "7 Oct 2023 bank branch window: CLOSED",
+      "source_ids": [
+        "rbi_pr_62669",
+        "x_rbi_2075078294144438691"
+      ],
+      "accent": "emerald",
+      "cue_frame": 1650,
+      "visual": "none",
+      "credit": ""
+    },
+    {
+      "id": "cta",
+      "from": 1845,
+      "to": 1950,
+      "kind": "end",
+      "kicker": "SOURCES: RBI · PIB · @RBI",
+      "headline": "SAVE · SHARE · FOLLOW",
+      "detail": "Facts > forwards",
+      "stat": "",
+      "stat_label": "",
+      "source_ids": [
+        "rbi_pr_55707",
+        "pib_1942514",
+        "rbi_pr_30458",
+        "rbi_pr_62669",
+        "x_rbi_2075078294144438691"
+      ],
+      "accent": "emerald",
+      "cue_frame": 1860,
+      "visual": "none",
+      "credit": ""
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 75,
+      "text": "₹2000 BAND? WhatsApp pe panic"
+    },
+    {
+      "start": 75,
+      "end": 150,
+      "text": "Ruk jao, sach alag hai"
+    },
+    {
+      "start": 150,
+      "end": 240,
+      "text": "19 May 2023 RBI ne withdraw kiya"
+    },
+    {
+      "start": 240,
+      "end": 330,
+      "text": "Clean Note Policy, printing 2018-19 band"
+    },
+    {
+      "start": 330,
+      "end": 420,
+      "text": "Lekin withdrawal ka matlab ban nahi"
+    },
+    {
+      "start": 420,
+      "end": 510,
+      "text": "Legal tender — abhi bhi valid"
+    },
+    {
+      "start": 510,
+      "end": 570,
+      "text": "Pehli baar nahi: 22 Jan 2014 bhi"
+    },
+    {
+      "start": 570,
+      "end": 675,
+      "text": "31 Mar 2018: ₹6.73 lakh crore peak"
+    },
+    {
+      "start": 675,
+      "end": 780,
+      "text": "37.3% of all currency notes"
+    },
+    {
+      "start": 780,
+      "end": 870,
+      "text": "31 Mar 2023: ₹3.62 lakh crore"
+    },
+    {
+      "start": 870,
+      "end": 960,
+      "text": "10.8% of all currency notes"
+    },
+    {
+      "start": 960,
+      "end": 1080,
+      "text": "19 May 2023: ₹3.56 lakh crore out"
+    },
+    {
+      "start": 1080,
+      "end": 1230,
+      "text": "30 Jun 2023: ₹2.72 lakh crore wapas"
+    },
+    {
+      "start": 1230,
+      "end": 1320,
+      "text": "Latest status, 1 May 2026"
+    },
+    {
+      "start": 1320,
+      "end": 1410,
+      "text": "30 Apr 2026: ₹5,451 crore left, 98.47% wapas"
+    },
+    {
+      "start": 1410,
+      "end": 1515,
+      "text": "‘Bekaar hai’ forward: NO PROOF"
+    },
+    {
+      "start": 1515,
+      "end": 1620,
+      "text": "@RBI · 9 Jul 2026 ne confirm kiya"
+    },
+    {
+      "start": 1620,
+      "end": 1710,
+      "text": "1) 19 RBI Issue Offices mein exchange"
+    },
+    {
+      "start": 1710,
+      "end": 1778,
+      "text": "2) India Post se bhejo, credit pao"
+    },
+    {
+      "start": 1778,
+      "end": 1845,
+      "text": "3) Legal tender — ghabrao mat"
+    },
+    {
+      "start": 1845,
+      "end": 1950,
+      "text": "Save · Share · Follow | RBI · PIB"
+    }
+  ],
+  "audio_cues": [
+    {
+      "frame": 0,
+      "type": "type_tick",
+      "gain": 0.55
+    },
+    {
+      "frame": 15,
+      "type": "type_tick",
+      "gain": 0.45
+    },
+    {
+      "frame": 30,
+      "type": "type_tick",
+      "gain": 0.45
+    },
+    {
+      "frame": 45,
+      "type": "type_tick",
+      "gain": 0.5
+    },
+    {
+      "frame": 60,
+      "type": "stamp",
+      "gain": 0.9
+    },
+    {
+      "frame": 90,
+      "type": "whoosh",
+      "gain": 0.6
+    },
+    {
+      "frame": 150,
+      "type": "paper",
+      "gain": 0.7
+    },
+    {
+      "frame": 165,
+      "type": "type_tick",
+      "gain": 0.5
+    },
+    {
+      "frame": 195,
+      "type": "type_tick",
+      "gain": 0.5
+    },
+    {
+      "frame": 225,
+      "type": "type_tick",
+      "gain": 0.5
+    },
+    {
+      "frame": 255,
+      "type": "sub_hit",
+      "gain": 0.8
+    },
+    {
+      "frame": 330,
+      "type": "silence_drop",
+      "gain": 0.9
+    },
+    {
+      "frame": 390,
+      "type": "chime",
+      "gain": 0.85
+    },
+    {
+      "frame": 420,
+      "type": "riser",
+      "gain": 0.7
+    },
+    {
+      "frame": 510,
+      "type": "paper",
+      "gain": 0.7
+    },
+    {
+      "frame": 540,
+      "type": "chime",
+      "gain": 0.6
+    },
+    {
+      "frame": 600,
+      "type": "tick",
+      "gain": 0.5
+    },
+    {
+      "frame": 650,
+      "type": "tick",
+      "gain": 0.5
+    },
+    {
+      "frame": 700,
+      "type": "tick",
+      "gain": 0.55
+    },
+    {
+      "frame": 750,
+      "type": "tick",
+      "gain": 0.6
+    },
+    {
+      "frame": 800,
+      "type": "sub_hit",
+      "gain": 0.7
+    },
+    {
+      "frame": 850,
+      "type": "tick",
+      "gain": 0.5
+    },
+    {
+      "frame": 900,
+      "type": "tick",
+      "gain": 0.55
+    },
+    {
+      "frame": 975,
+      "type": "tick",
+      "gain": 0.5
+    },
+    {
+      "frame": 1020,
+      "type": "tick",
+      "gain": 0.55
+    },
+    {
+      "frame": 1100,
+      "type": "whoosh",
+      "gain": 0.6
+    },
+    {
+      "frame": 1150,
+      "type": "tick",
+      "gain": 0.5
+    },
+    {
+      "frame": 1200,
+      "type": "tick",
+      "gain": 0.55
+    },
+    {
+      "frame": 1260,
+      "type": "chime",
+      "gain": 0.85
+    },
+    {
+      "frame": 1320,
+      "type": "tick",
+      "gain": 0.5
+    },
+    {
+      "frame": 1380,
+      "type": "tick",
+      "gain": 0.55
+    },
+    {
+      "frame": 1410,
+      "type": "stamp",
+      "gain": 0.95
+    },
+    {
+      "frame": 1530,
+      "type": "camera",
+      "gain": 0.75
+    },
+    {
+      "frame": 1650,
+      "type": "chime",
+      "gain": 0.7
+    },
+    {
+      "frame": 1710,
+      "type": "chime",
+      "gain": 0.7
+    },
+    {
+      "frame": 1778,
+      "type": "chime",
+      "gain": 0.75
+    },
+    {
+      "frame": 1860,
+      "type": "sub_hit",
+      "gain": 0.75
+    },
+    {
+      "frame": 1900,
+      "type": "chime",
+      "gain": 0.7
+    }
+  ]
+}

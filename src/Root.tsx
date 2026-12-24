@@ -10,6 +10,7 @@ import { LeadMasksDocumentaryVertical, LEAD_MASKS_DOCUMENTARY_VERTICAL } from ".
 import { CiaJfkOswaldVertical, getCiaJfkDuration } from "./documentary/compositions/CiaJfkOswaldVertical";
 import { U2PowersVertical, U2_POWERS_DURATION } from "./documentary/compositions/U2PowersVertical";
 import { CyberHookDemo, CYBER_HOOK_DURATION } from "./documentary/compositions/CyberHookDemo";
+import { Rbi2000Vertical, RBI_2000_DURATION } from "./documentary/compositions/Rbi2000Vertical";
 
 export const Root: React.FC = () => (
   <>
@@ -96,6 +97,15 @@ export const Root: React.FC = () => (
         height={HEIGHT}
         fps={FPS}
         durationInFrames={CYBER_HOOK_DURATION}
+        defaultProps={{}}
+      />
+      <Composition
+        id="Rbi2000Vertical"
+        component={Rbi2000Vertical}
+        width={WIDTH}
+        height={HEIGHT}
+        fps={FPS}
+        durationInFrames={RBI_2000_DURATION}
         defaultProps={{}}
       />
     </Folder>

@@ -1,0 +1,93 @@
+name: Render Rbi2000Vertical
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
+
+      - name: Install dependencies
+        run: rm -f package-lock.json && npm install --no-audit --no-fund
+
+      - name: Typecheck and rbi2000 tests
+        run: |
+          npx tsc --noEmit
+          node --test tests/rbi2000.test.mjs
+
+      - name: Install ffmpeg and Remotion Chromium libraries
+        run: |
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          sudo apt-get update && sudo apt-get install -y libnss3 libdbus-1-3 libatk1.0-0 libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libgbm-dev libcups2 libcairo2 libpango-1.0-0 libatk-bridge2.0-0
+
+      - name: Generate rbi2000 audio
+        run: python3 tools/audio/gen-rbi2000-audio.py
+
+      - name: Ensure Remotion browser
+        run: npx remotion browser ensure
+
+      - name: Render Rbi2000Vertical MP4
+        run: |
+          mkdir -p out/rbi2000
+          npx remotion render Rbi2000Vertical out/rbi2000/Rbi2000Vertical.mp4 --codec=h264 --crf=18 --image-format=jpeg --log=info
+
+      - name: Verify MP4
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import subprocess
+
+          final = "out/rbi2000/Rbi2000Vertical.mp4"
+          summary_path = os.environ["GITHUB_STEP_SUMMARY"]
+
+          probe = subprocess.run(
+              ["ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", final],
+              stdout=subprocess.PIPE,
+              stderr=subprocess.PIPE,
+              text=True,
+          )
+          if probe.returncode != 0:
+              print(probe.stderr)
+              raise SystemExit(probe.returncode)
+
+          data = json.loads(probe.stdout)
+          video = next(s for s in data["streams"] if s["codec_type"] == "video")
+          audio = next((s for s in data["streams"] if s["codec_type"] == "audio"), None)
+
+          lines = [
+              f"Resolution: {video['width']}x{video['height']}",
+              f"FPS: {video.get('avg_frame_rate') or video.get('r_frame_rate')}",
+              f"Duration: {data['format']['duration']}",
+              f"Video codec: {video['codec_name']}",
+              f"Audio stream: {audio['codec_name'] if audio else 'none'}",
+          ]
+
+          with open(summary_path, "a", encoding="utf-8") as summary:
+              summary.write("## Rbi2000Vertical render verification\n\n")
+              summary.write("```text\n")
+              summary.write("\n".join(lines))
+              summary.write("\n```\n")
+          PY
+
+      - name: Upload MP4
+        uses: actions/upload-artifact@v7
+        with:
+          path: out/rbi2000/Rbi2000Vertical.mp4
+          archive: false
+          retention-days: 7
+          if-no-files-found: error

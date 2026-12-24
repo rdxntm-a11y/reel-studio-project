@@ -1,0 +1,32 @@
+# Attribution — rbi2000
+
+All visuals are approved, locally downloaded, and deterministically loaded via staticFile(). No uncredited or watermarked photos.
+
+- ast_001 — ₹2000 banknote obverse (MG series, 2016)
+  - Author: Reserve Bank of India
+  - License: GODL-India (Government Open Data License - India) https://www.gov.in/data/dataset/godl-india-license
+  - Source: https://commons.wikimedia.org/wiki/File:India_new_2000_INR,_MG_series,_2016,_obverse.jpg
+  - File: public/documentary/rbi2000/assets/rbi2000_obverse.jpg
+  - On-screen credit: "RBI · GODL-India" (framed evidence card)
+
+- ast_002 — ₹2000 banknote reverse (Oct 2016 - Nov 2023)
+  - Author: Reserve Bank of India
+  - License: GODL-India (Government Open Data License - India) https://www.gov.in/data/dataset/godl-india-license
+  - Source: https://commons.wikimedia.org/wiki/File:India_new_2000_INR,_MG_series,_2016,_reverse.jpg
+  - File: public/documentary/rbi2000/assets/rbi2000_reverse.jpg
+  - On-screen credit: "RBI · GODL-India" (framed evidence card)
+
+- ast_003 — Reserve Bank of India, Mumbai HQ (September 2024)
+  - Author: DesiBoy101
+  - License: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+  - Source: https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India,_Mumbai_HQ_in_September_2024.jpg
+  - File: public/documentary/rbi2000/assets/rbi_mumbai_hq.jpg
+  - On-screen credit: "DesiBoy101 · CC BY 4.0" (framed evidence card)
+
+Primary documentary sources:
+- RBI PR 2023-2024/257 (19 May 2023): https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=55707
+- PIB PRID 1942514 (25 Jul 2023): https://www.pib.gov.in/PressReleasePage.aspx?PRID=1942514
+- RBI PR 2013-2014/1472 (22 Jan 2014): https://rbi.org.in/scripts/FS_PressRelease.aspx?prid=30458&fn=2753
+- RBI PR 2026-2027/190 (01 May 2026): https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62669
+- @RBI (02 Feb 2026): https://x.com/RBI/status/2018300704818164141
+- @RBI (09 Jul 2026): https://x.com/RBI/status/2075078294144438691

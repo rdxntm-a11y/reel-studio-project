@@ -1,0 +1,169 @@
+{
+  "project_id": "rbi2000",
+  "title": "₹2000 Note — Withdrawn, NOT Banned",
+  "language": "Roman Hinglish",
+  "fps": 30,
+  "duration_frames": 1950,
+  "generated_at": "2026-12-24",
+  "sources": [
+    {
+      "id": "rbi_pr_55707",
+      "publisher": "Reserve Bank of India",
+      "date": "2023-05-19",
+      "press_release": "2023-2024/257",
+      "title": "₹2000 Denomination Banknotes – Withdrawal from Circulation; Will continue as Legal Tender",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=55707",
+      "pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR257180523ALL%20BANKS64E5FDBEBAE14112A3ACE71F04AE5E2F.PDF",
+      "archive_url": "http://web.archive.org/web/20260903072948/https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=55707",
+      "verified_via": "obscura_browser_navigate + obscura_browser_extract",
+      "exact_quotes": [
+        "The banknotes in ₹2000 denomination will continue to be legal tender",
+        "RBI has decided to withdraw the ₹2000 denomination banknotes from circulation under the Clean Note Policy"
+      ],
+      "facts": [
+        "Introduced in November 2016 under Section 24(1) of the RBI Act, 1934",
+        "Printing of ₹2000 banknotes discontinued in 2018-19",
+        "89% of ₹2000 banknotes issued prior to March 2017",
+        "4-5 years estimated lifespan",
+        "Value at peak ₹6.73 lakh crore as on March 31, 2018 (37.3% of Notes in Circulation)",
+        "Value ₹3.62 lakh crore as on March 31, 2023 (10.8% of Notes in Circulation)",
+        "Deposit without restrictions and exchange upto ₹20,000/- at a time from May 23, 2023",
+        "Deposit/exchange facility at bank branches available until September 30, 2023",
+        "Similar withdrawal undertaken in 2013-2014"
+      ]
+    },
+    {
+      "id": "pib_1942514",
+      "publisher": "Press Information Bureau, Government of India",
+      "date": "2023-07-25",
+      "title": "Rajya Sabha written reply by MoS Finance Shri Pankaj Chaudhary (Unstarred Question 1693)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1942514",
+      "archive_url": "http://web.archive.org/web/20240429165513/https://pib.gov.in/PressReleasePage.aspx?PRID=1942514",
+      "verified_via": "obscura_browser_navigate + obscura_browser_extract",
+      "facts": [
+        "2017: 329 crore pieces / ₹6,57,063 crore",
+        "2018: 336 crore pieces / ₹6,72,642 crore",
+        "2019: 329 crore pieces / ₹6,58,199 crore",
+        "2020: 274 crore pieces / ₹5,47,952 crore",
+        "2021: 245 crore pieces / ₹4,90,195 crore",
+        "2022: 214 crore pieces / ₹4,28,394 crore",
+        "2023: 181 crore pieces / ₹3,62,220 crore",
+        "177.93 crore notes / ₹3.56 lakh crore in circulation on 19 May 2023",
+        "41.80 crore notes / ₹0.84 lakh crore in circulation by 30 June 2023",
+        "136.13 crore notes / ₹2.72 lakh crore returned May 19 to June 30, 2023"
+      ]
+    },
+    {
+      "id": "rbi_pr_30458",
+      "publisher": "Reserve Bank of India",
+      "date": "2014-01-22",
+      "press_release": "2013-2014/1472",
+      "title": "Withdrawal of Banknotes issued prior to 2005",
+      "url": "https://rbi.org.in/scripts/FS_PressRelease.aspx?prid=30458&fn=2753",
+      "archive_url": "http://web.archive.org/web/20260717121428/https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=30458&fn=2753",
+      "verified_via": "obscura_browser_navigate + obscura_browser_extract",
+      "exact_quotes": [
+        "after March 31, 2014, it will completely withdraw from circulation all banknotes issued prior to 2005",
+        "will continue to be legal tender",
+        "public not to panic"
+      ],
+      "facts": [
+        "From July 01, 2014 non-customers exchanging more than 10 pieces of ₹500/₹1000 need ID and residence proof"
+      ]
+    },
+    {
+      "id": "rbi_pr_62669",
+      "publisher": "Reserve Bank of India",
+      "date": "2026-05-01",
+      "press_release": "2026-2027/190",
+      "title": "Withdrawal of ₹2000 Denomination Banknotes – Status",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62669",
+      "archive_url": "http://web.archive.org/web/20260906001555/https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62669",
+      "verified_via": "obscura_browser_navigate + obscura_browser_extract",
+      "exact_quotes": ["The ₹2000 banknotes continue to be legal tender."],
+      "facts": [
+        "Last press release in this regard published on April 01, 2026",
+        "Bank branch deposit/exchange facility available upto October 07, 2023",
+        "Exchange available at 19 Issue Offices of the Reserve Bank (RBI Issue Offices) since May 19, 2023",
+        "From October 09, 2023 RBI Issue Offices accept ₹2000 banknotes for deposit into bank accounts",
+        "Public can send banknotes through India Post from any post office to any RBI Issue Office for credit to bank accounts",
+        "₹3.56 lakh crore at COB May 19, 2023 declined to ₹5,451 crore at COB April 30, 2026",
+        "98.47% of ₹2000 banknotes returned",
+        "19 RBI Issue Offices: Ahmedabad, Bangalore, Belapur, Bhopal, Bhubaneswar, Chandigarh, Chennai, Guwahati, Hyderabad, Jaipur, Jammu, Kanpur, Kolkata, Lucknow, Mumbai, Nagpur, New Delhi, Patna and Thiruvananthapuram"
+      ]
+    },
+    {
+      "id": "x_rbi_2018300704818164141",
+      "publisher": "Reserve Bank of India (@RBI)",
+      "date": "2026-02-02",
+      "url": "https://x.com/RBI/status/2018300704818164141",
+      "oembed_file": "projects/rbi2000/oembed/2018300704818164141.json",
+      "tweet_text": "₹2000 मूल्यवर्ग के बैंकनोटों को वापस लेना – स्थिति Withdrawal of ₹2000 Denomination Banknotes – Status https://t.co/LBBsyLo8u2",
+      "resolved_pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR2033F177B8D1CBE743A3AE2F6B10F17C843B.PDF",
+      "post_time": "5:59 PM · Feb 2, 2026",
+      "verified_via": "obscura_browser_snapshot + publish.x.com/oembed"
+    },
+    {
+      "id": "x_rbi_2075078294144438691",
+      "publisher": "Reserve Bank of India (@RBI)",
+      "date": "2026-07-09",
+      "url": "https://x.com/RBI/status/2075078294144438691",
+      "oembed_file": "projects/rbi2000/oembed/2075078294144438691.json",
+      "tweet_text": "Most ₹2000 banknotes in circulation have already been returned, but if you still have one, here's what you should know: - ₹2000 banknotes continue to be legal tender - You can exchange them at the 19 RBI Issue Offices - You can also send them through India Post to any RBI Issue Office for credit to your account. Stay informed. Stay updated with RBI. Check out this link for more detailed information: https://t.co/EEei5qifzc",
+      "resolved_pdf_url": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR190338E9B29985C41C1BD18F12DF791F918.PDF",
+      "post_time": "10:13 AM · Jul 9, 2026",
+      "verified_via": "obscura_browser_evaluate + publish.x.com/oembed"
+    }
+  ],
+  "claims": [
+    { "id": "cl_01", "text": "RBI withdrew ₹2000 from circulation on 19 May 2023, not banned it", "source_ids": ["rbi_pr_55707"], "status": "verified" },
+    { "id": "cl_02", "text": "₹2000 banknotes continue to be legal tender", "source_ids": ["rbi_pr_55707", "rbi_pr_62669", "x_rbi_2075078294144438691"], "status": "verified" },
+    { "id": "cl_03", "text": "Pre-2005 banknotes were withdrawn in 2014; this is not India's first-ever withdrawal", "source_ids": ["rbi_pr_30458"], "status": "verified" },
+    { "id": "cl_04", "text": "Peak ₹6.73 lakh crore on 31 Mar 2018 (37.3%) and ₹3.62 lakh crore on 31 Mar 2023 (10.8%)", "source_ids": ["rbi_pr_55707"], "status": "verified" },
+    { "id": "cl_05", "text": "177.93 crore notes / ₹3.56 lakh crore on 19 May 2023 down to 41.80 crore / ₹0.84 lakh crore by 30 Jun 2023; 136.13 crore / ₹2.72 lakh crore returned", "source_ids": ["pib_1942514"], "status": "verified" },
+    { "id": "cl_06", "text": "₹5,451 crore left and 98.47% returned as on 30 Apr 2026", "source_ids": ["rbi_pr_62669"], "status": "verified" },
+    { "id": "cl_07", "text": "Current options: 19 RBI Issue Offices or India Post to any RBI Issue Office for credit to bank account", "source_ids": ["rbi_pr_62669", "x_rbi_2075078294144438691"], "status": "verified" },
+    { "id": "cl_08", "text": "Bank branch deposit/exchange window ended 07 Oct 2023; ₹20,000 per-visit exchange ran from 23 May 2023", "source_ids": ["rbi_pr_55707", "rbi_pr_62669"], "status": "verified" },
+    { "id": "cl_09", "text": "WhatsApp rumour that ₹2000 notes are worthless now", "source_ids": ["rbi_pr_62669"], "status": "no_proof", "note": "Contradicted by RBI legal-tender statement; no evidence for the rumour." }
+  ],
+  "visual_assets": [
+    {
+      "asset_id": "ast_001",
+      "file": "public/documentary/rbi2000/assets/rbi2000_obverse.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:India_new_2000_INR,_MG_series,_2016,_obverse.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/India_new_2000_INR%2C_MG_series%2C_2016%2C_obverse.jpg",
+      "author": "Reserve Bank of India",
+      "license": "GODL-India (Government Open Data License - India)",
+      "license_url": "https://www.gov.in/data/dataset/godl-india-license",
+      "dimensions": "1164x456",
+      "attribution_required": true,
+      "frame_rule": "framed evidence card, never full-height stretched"
+    },
+    {
+      "asset_id": "ast_002",
+      "file": "public/documentary/rbi2000/assets/rbi2000_reverse.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:India_new_2000_INR,_MG_series,_2016,_reverse.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/India_new_2000_INR%2C_MG_series%2C_2016%2C_reverse.jpg",
+      "author": "Reserve Bank of India",
+      "license": "GODL-India (Government Open Data License - India)",
+      "license_url": "https://www.gov.in/data/dataset/godl-india-license",
+      "dimensions": "1164x460",
+      "attribution_required": true,
+      "frame_rule": "framed evidence card, never full-height stretched"
+    },
+    {
+      "asset_id": "ast_003",
+      "file": "public/documentary/rbi2000/assets/rbi_mumbai_hq.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reserve_Bank_of_India,_Mumbai_HQ_in_September_2024.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Reserve_Bank_of_India%2C_Mumbai_HQ_in_September_2024.jpg",
+      "author": "DesiBoy101",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "date": "2024-09-22",
+      "dimensions_original": "4000x3000",
+      "dimensions_local": "1200x900",
+      "attribution_required": true,
+      "frame_rule": "framed evidence card"
+    }
+  ]
+}
