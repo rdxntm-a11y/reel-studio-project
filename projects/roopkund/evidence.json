@@ -1,0 +1,220 @@
+{
+  "project_id": "roopkund",
+  "title": "Roopkund: Skeleton Lake",
+  "language": "hi",
+  "fps": 30,
+  "duration_frames": 1500,
+  "generated_at": "2026-12-26T00:00:00Z",
+  "sources": [
+    {
+      "id": "harney2019",
+      "publisher": "Nature Communications / PubMed Central (PMC6702210)",
+      "date": "2019-08-20",
+      "title": "Ancient DNA from the skeletons of Roopkund Lake reveals Mediterranean migrants in India",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6702210/",
+      "pdf_url": "https://www.nature.com/articles/s41467-019-11357-9.pdf",
+      "archive_url": "https://upload.wikimedia.org/wikipedia/commons/5/53/S41467-019-11357-9.pdf",
+      "verified_via": "obscura_browser_evaluate on PMC6702210 full text (Nature.com direct returned HTTP 503)",
+      "exact_quotes": [
+        "Situated at over 5,000 meters above sea level in the Himalayan Mountains, Roopkund Lake is home to the scattered skeletal remains of several hundred individuals of unknown origin. We report genome-wide ancient DNA for 38 skeletons from Roopkund Lake, and find that they cluster into three distinct groups.",
+        "Nestled deep in the Himalayan mountains at 5029 m above sea level, Roopkund Lake is a small body of water (~40 m in diameter)...",
+        "These findings refute previous suggestions that the skeletons of Roopkund Lake were deposited in a single catastrophic event.",
+        "at least two key phases of deposition of human remains separated by around one thousand years and with significant heterogeneity in the dates for the earlier individuals indicating that they could not all have died in a single catastrophic event.",
+        "Open Access This article is licensed under a Creative Commons Attribution 4.0 International License..."
+      ],
+      "facts": [
+        "28 authors, 16 affiliations; Harney, Nayak, Patterson, Joglekar, Mushrif-Tripathy, Reich, Rai et al.",
+        "DOI 10.1038/s41467-019-11357-9; PMCID PMC6702210; PMID 31431628",
+        "38 genome-wide ancient DNA samples: Roopkund_A 23 (13 M, 10 F) South Asian-related; Roopkund_B 14 (9 M, 5 F) eastern Mediterranean-related; Roopkund_C 1 M Southeast Asian-related",
+        "Radiocarbon: Roopkund_A 7th-10th centuries CE (~800 CE); Roopkund_B 17th-20th centuries CE (~1800 CE); Roopkund_C later period",
+        "Non-overlapping 95% confidence intervals (I6943 675-769 CE, I6941 894-985 CE) show even Roopkund_A was not deposited simultaneously",
+        "13 Roopkund_B + 1 Roopkund_C individuals have mutually overlapping 95% CIs",
+        "Stable isotope analysis of δ13C and δ15N from 45 individuals (37 with genome-wide data + 8 Roopkund_U); direct radiocarbon dates for 37 with genetic + isotope data; diet correlates with genetic groupings",
+        "Reliable descriptions of the Nanda Devi Raj Jat appear in the late 19th century; nearby temple inscriptions dated 8th-10th centuries suggest earlier pilgrimage origins",
+        "Indo-Greek / Alexander hypothesis for Roopkund_B described as unlikely; Roopkund_B cluster called 'more puzzling'",
+        "Supplementary Note 2 hailstorm hypothesis (three individuals with unhealed compression fractures) noted as one plausible scenario among others, not proven for all",
+        "CC BY 4.0; third-party material caveat: images included under CC license 'unless indicated otherwise in a credit line to the material'"
+      ]
+    },
+    {
+      "id": "uttarakhand_master_plan",
+      "publisher": "Uttarakhand Tourism Development Board (official government)",
+      "date": "2021-12-30",
+      "title": "Final Master Plan Report",
+      "url": "https://uttarakhandtourism.gov.in/assets/pdf/Final_Master%2520Plan_Report.pdf",
+      "pdf_url": "https://uttarakhandtourism.gov.in/assets/pdf/Final_Master%2520Plan_Report.pdf",
+      "archive_url": "",
+      "verified_via": "websearch indexed official PDF",
+      "exact_quotes": [
+        "9 Loharjung- Roopkund 117 2 12 3 3 Strenuous 2 5029 A Adventure"
+      ],
+      "facts": [
+        "Official trek inventory lists Roopkund at 5029 m, Chamoli, difficulty Strenuous/Adventure"
+      ]
+    },
+    {
+      "id": "uttarakhand_roopkund_trek",
+      "publisher": "Uttarakhand Tourism (official government)",
+      "date": "",
+      "title": "Roopkund Trek",
+      "url": "https://uttarakhandtourism.gov.in/treks-details/Roopkund%20Trek",
+      "pdf_url": "",
+      "archive_url": "",
+      "verified_via": "websearch indexed official page",
+      "exact_quotes": [
+        "Rishikesh - Mundoli - Wan - Bedni Bugyal Bhaggubasa-Roopkund - Homekund - Sutol - Ghat"
+      ],
+      "facts": [
+        "Duration 10 Days (2 extra if extended to Homekund); route length 103 kms"
+      ]
+    },
+    {
+      "id": "uttarakhand_nanda_devi",
+      "publisher": "Uttarakhand Tourism (official government)",
+      "date": "",
+      "title": "Nanda Devi National Park / Biosphere Reserve",
+      "url": "https://uttarakhandtourism.gov.in/destination/nanda-devi-national-park",
+      "pdf_url": "",
+      "archive_url": "",
+      "verified_via": "websearch indexed official page",
+      "exact_quotes": [],
+      "facts": [
+        "Nanda Devi Biosphere Reserve spans over 6,407.03 sq km across Chamoli, Pithoragarh and Bageshwar; UNESCO World Heritage site with two core zones (Nanda Devi National Park and Valley of Flowers National Park)"
+      ]
+    },
+    {
+      "id": "uttarakhand_gwaldam",
+      "publisher": "Uttarakhand Tourism (official government)",
+      "date": "",
+      "title": "Gwaldam",
+      "url": "https://uttarakhandtourism.gov.in/destination/gwaldam",
+      "pdf_url": "",
+      "archive_url": "",
+      "verified_via": "websearch indexed official page",
+      "exact_quotes": [
+        "The Nanda Devi Raj Jat Yatra, the most revered religious tour in the region that takes place in every 12 years, passes through Gwaldam."
+      ],
+      "facts": [
+        "Nanda Devi Raj Jat pilgrimage takes place every 12 years; Gwaldam is a base camp for the Roopkund trek"
+      ]
+    },
+    {
+      "id": "bbc2021",
+      "publisher": "BBC News",
+      "date": "2021-02-28",
+      "title": "The mystery of India's 'lake of skeletons'",
+      "url": "https://www.bbc.com/news/world-asia-india-56116533",
+      "pdf_url": "",
+      "archive_url": "",
+      "verified_via": "websearch indexed original BBC article (scraper mirror bbcbreakingnews.pages.dev rejected)",
+      "exact_quotes": [
+        "Roopkund Lake is located 5,029 metres (16,500ft) above sea level at the bottom of a steep slope on Trisul, one of India's highest mountains, in the state of Uttarakhand.",
+        "To date, the skeletal remains of an estimated 600-800 people have been found here."
+      ],
+      "facts": [
+        "Elevation 5,029 m (16,500 ft); estimated 600-800 people; discovered by a patrolling British forest ranger in 1942"
+      ]
+    },
+    {
+      "id": "ignca_negi",
+      "publisher": "Indira Gandhi National Centre for the Arts (IGNCA)",
+      "date": "2014-07-02",
+      "title": "Rupkund Human Remains: A Mystery Yet Unresolved",
+      "url": "https://ignca.gov.in/wp-content/uploads/2016/07/NKBose007b.pdf",
+      "pdf_url": "https://ignca.gov.in/wp-content/uploads/2016/07/NKBose007b.pdf",
+      "archive_url": "",
+      "verified_via": "websearch indexed official IGNCA PDF by R.S. Negi",
+      "exact_quotes": [
+        "H. K. Madhwal was the first official to chance upon the site a large number of human body remains on the lake shore on 2 September 1942.",
+        "According to various estimates about 200-300 body remains were visible but still some more may have been lying buried under the rocks or in the lake itself"
+      ],
+      "facts": [
+        "First official report 2 September 1942 by H. K. Madhwal; 200-300 remains visible at the surface, total unknown"
+      ]
+    },
+    {
+      "id": "ndtv2026",
+      "publisher": "NDTV India",
+      "date": "2026-12-08",
+      "title": "उत्तराखंड की रूपकुंड झील में दफन मिले सैकड़ों कंकाल, DNA टेस्ट के बाद वैज्ञानिक बोले- इनमें से ज्यादातर भारतीय नहीं",
+      "url": "https://ndtv.in/zara-hatke/roopkund-hundreds-skeleton-lake-mystery-greece-connection-uttarakhand-12431487",
+      "pdf_url": "",
+      "archive_url": "",
+      "verified_via": "websearch indexed original NDTV India article",
+      "exact_quotes": [
+        "साल 2019 में हार्वर्ड यूनिवर्सिटी के वैज्ञानिकों ने इन हड्डियों का डीएनए टेस्ट किया, जिसने दुनिया को हैरान कर दिया। रिसर्च में सामने आया कि मरने वाले लोग सिर्फ भारत या दक्षिण एशिया के नहीं थे। इनमें से एक बड़ा ग्रुप ऐसा था, जिनके पूर्वज यूनान (ग्रीस) के क्रीट द्वीप से ताल्लुक रखते थे।"
+      ],
+      "facts": [
+        "Dec 2026 Hindi viral resurgence source; repeats Raja Jasdhaval/Nanda Devi hailstorm folklore and overstates 'most were not Indian' and 'Crete' attribution"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "c01",
+      "text": "VERIFIED: Roopkund Lake sits at 5,029 m (~16,500 ft) in Chamoli, Uttarakhand, on a steep slope below Trisul; the lake is ~40 m across.",
+      "source_ids": ["harney2019", "uttarakhand_master_plan", "bbc2021"],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "c02",
+      "text": "VERIFIED: Forest ranger Hari Kishan Madhwal made the first official report of the bones on 2 September 1942.",
+      "source_ids": ["ignca_negi", "bbc2021"],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "c03",
+      "text": "VERIFIED: Genome-wide DNA from 38 skeletons splits into 3 groups — 23 South Asian-related, 14 eastern Mediterranean-related, 1 Southeast Asian-related.",
+      "source_ids": ["harney2019"],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "c04",
+      "text": "VERIFIED: They did not die in one event — at least two deposition phases roughly 1,000 years apart, ~800 CE and ~1800 CE; non-overlapping 95% radiocarbon intervals show even the earlier group was not simultaneous.",
+      "source_ids": ["harney2019"],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "c05",
+      "text": "VERIFIED: Diet isotopes (δ13C, δ15N) from 45 individuals (37 with genomes) correlate with the genetic groupings.",
+      "source_ids": ["harney2019"],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "c06",
+      "text": "VERIFIED: Nanda Devi Raj Jat pilgrimage runs every 12 years; 8th-10th century temple inscriptions hint at earlier pilgrimage roots; Indo-Greek/Alexander link for Roopkund_B called unlikely.",
+      "source_ids": ["harney2019", "uttarakhand_gwaldam"],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "c07",
+      "text": "VERIFIED: Hailstorm is a prior-report hypothesis for three skull injuries, not a proven cause for all; the 2019 paper calls other scenarios plausible.",
+      "source_ids": ["harney2019"],
+      "status": "VERIFIED"
+    },
+    {
+      "id": "c08",
+      "text": "ESTIMATE: Several hundred people — published estimates range 200-300 visible, 300-800, or 600-800; no exact inventory exists because bones are scattered and the site is disturbed.",
+      "source_ids": ["harney2019", "ignca_negi", "bbc2021"],
+      "status": "ESTIMATE"
+    },
+    {
+      "id": "c09",
+      "text": "DISPUTED: 'All were one king's army wiped out by a single 9th-century hailstorm' — folklore, refuted as a single event by radiocarbon dates and ancient DNA.",
+      "source_ids": ["harney2019", "ndtv2026"],
+      "status": "DISPUTED"
+    },
+    {
+      "id": "c10",
+      "text": "DISPUTED: 'Most of the dead were Greek/Cretan' — in the 38-genome sample 23 (60%) are South Asian-related and 14 (37%) eastern Mediterranean-related; Crete is an ancestry affinity, not a documented migration from Crete.",
+      "source_ids": ["harney2019", "ndtv2026"],
+      "status": "DISPUTED"
+    },
+    {
+      "id": "c11",
+      "text": "DISPUTED: 'Japanese soldiers' — 1942 British fear; radiocarbon and DNA show the remains are centuries old.",
+      "source_ids": ["harney2019", "ignca_negi"],
+      "status": "DISPUTED"
+    }
+  ]
+}

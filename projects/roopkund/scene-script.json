@@ -1,0 +1,438 @@
+{
+  "project_id": "roopkund",
+  "composition_id": "RoopkundVertical",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration_frames": 1451,
+  "mood_flip_frame": 537,
+  "safe": {
+    "x": 60,
+    "width": 840,
+    "watermark_y": 266,
+    "label_y": 322,
+    "stage_y": 392,
+    "rail_y": 1398,
+    "caption_y": 1478,
+    "credit_y": 1524
+  },
+  "pivots": [
+    {
+      "id": "contradiction",
+      "start": 18.405,
+      "end": 21.301,
+      "phrase": "पर दो हज़ार उन्नीस की नेचर स्टडी में उल्टा निकला।"
+    },
+    {
+      "id": "origin",
+      "start": 22.701,
+      "end": 24.693,
+      "phrase": "और रुको, ये आए कहाँ से थे?"
+    },
+    {
+      "id": "timeline",
+      "start": 31.805,
+      "end": 36.322,
+      "phrase": "वक़्त भी अलग — करीब आठ सौ और अठारह सौ ईस्वी, यानी हज़ार साल का फ़र्क़।"
+    },
+    {
+      "id": "verdict",
+      "start": 38.47,
+      "end": 42.75,
+      "phrase": "तो न ज़्यादातर ग्रीक थे, न कोई एक हादसा — ये अलग-अलग सदियों के लोग थे।"
+    }
+  ],
+  "beats": [
+    {
+      "id": "hook",
+      "from": 0,
+      "to": 222,
+      "kind": "hook",
+      "format": "COMMON_BELIEF",
+      "kicker": "COMMON BELIEF / ROOPKUND",
+      "headline": "सैकड़ों कंकाल,\nएक हेलस्टॉर्म?",
+      "detail": "यही कहानी सदियों से चल रही है — लेकिन सच इससे कहीं अलग है",
+      "stat": "5,029 m · ~40 m WIDE",
+      "stat_label": "CHAMOLI, UTTARAKHAND · POPULAR ESTIMATE: 300–800",
+      "source_ids": [
+        "harney2019",
+        "uttarakhand_master_plan",
+        "uttarakhand_roopkund_trek"
+      ],
+      "accent": "crimson",
+      "cue_frame": 0,
+      "visual": "roopkund_lake_2014.jpg",
+      "credit": "Schwiki / Wikimedia Commons · CC BY-SA 4.0",
+      "disputed_label": ""
+    },
+    {
+      "id": "setup_place",
+      "from": 222,
+      "to": 378,
+      "kind": "setup",
+      "format": "COMMON_BELIEF",
+      "kicker": "CHAMOLI / 2 SEP 1942",
+      "headline": "5,029 मीटर ऊपर",
+      "detail": "पहली आधिकारिक रिपोर्ट: H. K. Madhwal · सैकड़ों कंकाल, झील ~40 m चौड़ी",
+      "stat": "5,029 m",
+      "stat_label": "≈16,500 FT · BELOW TRISUL",
+      "source_ids": [
+        "harney2019",
+        "uttarakhand_master_plan",
+        "ignca_negi"
+      ],
+      "accent": "neutral",
+      "cue_frame": 222,
+      "visual": "uttarakhand_locator.svg",
+      "credit": "Planemad / Milenioscuro / Wikimedia Commons · CC BY-SA 3.0",
+      "secondary_visual": "roopkund_trishul_2013.jpg",
+      "secondary_credit": "Ashokyadav739 / Wikimedia Commons · CC BY-SA 4.0"
+    },
+    {
+      "id": "folklore_disputed",
+      "from": 378,
+      "to": 537,
+      "kind": "folklore",
+      "format": "COMMON_BELIEF",
+      "kicker": "POPULAR CLAIM / DISPUTED",
+      "headline": "राजा की सेना?\nजापानी सैनिक?",
+      "detail": "ओलावृष्टि वाली कहानी सिर्फ़ पुरानी रिपोर्ट का एक अनुमान है — डीएनए से मेल नहीं खाती",
+      "stat": "DISPUTED",
+      "stat_label": "ONE KING'S ARMY / JAPANESE SOLDIERS",
+      "source_ids": [
+        "harney2019",
+        "ignca_negi",
+        "bbc2021",
+        "ndtv2026"
+      ],
+      "accent": "crimson",
+      "cue_frame": 394,
+      "visual": "roopkund_skeletons_2014.jpg",
+      "credit": "Schwiki / Wikimedia Commons · CC BY-SA 4.0",
+      "disputed_label": "DISPUTED / HYPOTHESIS"
+    },
+    {
+      "id": "contradiction",
+      "from": 537,
+      "to": 681,
+      "kind": "contradiction",
+      "format": "CONTRADICT",
+      "kicker": "NATURE / HARNEY ET AL. 2019",
+      "headline": "2019 में\nउल्टा निकला",
+      "detail": "ये एक साथ नहीं मरे — और जिनके कंकाल हैं, वे भी एक जगह के नहीं थे",
+      "stat": "NOT ONE EVENT",
+      "stat_label": "38 GENOMES · 3 ANCESTRY GROUPS",
+      "source_ids": [
+        "harney2019"
+      ],
+      "accent": "emerald",
+      "cue_frame": 552,
+      "visual": "nature_fig2_genetics.png",
+      "credit": "Harney et al., Nature Communications 2019 · CC BY 4.0"
+    },
+    {
+      "id": "dna_count",
+      "from": 681,
+      "to": 951,
+      "kind": "counter",
+      "format": "CONTRADICT",
+      "kicker": "38 GENOMES / 2019 STUDY",
+      "headline": "कहाँ से आए थे?",
+      "detail": "अड़तीस सैंपल में तीन अलग पृष्ठभूमि",
+      "stat": "23 / 14 / 1",
+      "stat_label": "SOUTH ASIAN / E. MEDITERRANEAN / SE ASIAN",
+      "source_ids": [
+        "harney2019"
+      ],
+      "accent": "emerald",
+      "cue_frame": 681,
+      "visual": "crete_locator.svg",
+      "credit": "Eric Gaba (Sting); Xfigpower / Wikimedia Commons · CC BY-SA 3.0",
+      "secondary_visual": "nature_fig2_genetics.png",
+      "secondary_credit": "Harney et al., Nature Communications 2019 · CC BY 4.0",
+      "counter_beats": [
+        {
+          "at": 783,
+          "value": 23,
+          "label": "SOUTH ASIAN"
+        },
+        {
+          "at": 818,
+          "value": 14,
+          "label": "E. MEDITERRANEAN"
+        },
+        {
+          "at": 892,
+          "value": 1,
+          "label": "SE ASIAN"
+        }
+      ]
+    },
+    {
+      "id": "timeline_split",
+      "from": 951,
+      "to": 1090,
+      "kind": "timeline",
+      "format": "STAY",
+      "kicker": "RADIOCARBON / 95% CIs",
+      "headline": "1,000 साल का फ़र्क़",
+      "detail": "Roopkund_A ≈800 CE (I6943 675–769 · I6941 894–985 CE) · Roopkund_B ≈1800 CE",
+      "stat": "~800 CE  ≠  ~1800 CE",
+      "stat_label": "TWO SEPARATE PERIODS · NON-OVERLAPPING 95% CIs",
+      "source_ids": [
+        "harney2019"
+      ],
+      "accent": "emerald",
+      "cue_frame": 954,
+      "visual": "nature_fig3_radiocarbon_isotopes.png",
+      "credit": "Harney et al., Nature Communications 2019 · CC BY 4.0",
+      "markers": [
+        {
+          "frame": 1000,
+          "label": "≈800 CE · Roopkund_A"
+        },
+        {
+          "frame": 1023,
+          "label": "≈1800 CE · Roopkund_B"
+        }
+      ]
+    },
+    {
+      "id": "diet_and_verdict",
+      "from": 1090,
+      "to": 1282,
+      "kind": "verdict",
+      "format": "WHY",
+      "kicker": "ISOTOPES δ13C / δ15N + DNA",
+      "headline": "न ज़्यादातर ग्रीक,\nन एक हादसा",
+      "detail": "खाना भी अलग था · 23/38 साउथ एशियन · Crete से सिर्फ़ आनुवंशिक समीपता, राष्ट्रीयता नहीं",
+      "stat": "NO SINGLE EVENT",
+      "stat_label": "38 GENOMES · ISOTOPES δ13C/δ15N · HARNEY ET AL. 2019",
+      "source_ids": [
+        "harney2019"
+      ],
+      "accent": "emerald",
+      "cue_frame": 1154,
+      "visual": "roopkund_mystery_lake_2016.jpg",
+      "credit": "Shubhamrathod15 / Wikimedia Commons · CC BY-SA 4.0"
+    },
+    {
+      "id": "outro",
+      "from": 1282,
+      "to": 1451,
+      "kind": "outro",
+      "format": "WHY",
+      "kicker": "SOURCE / HARNEY ET AL., NATURE COMMUNICATIONS 2019",
+      "headline": "असली सच,\nएक मिनट में",
+      "detail": "क्या ये तीर्थयात्री थे या व्यापारी? अभी कोई पक्का जवाब नहीं — यही सबसे बड़ा सवाल है",
+      "stat": "SAVE · SHARE · FOLLOW",
+      "stat_label": "SOURCE: HARNEY ET AL., NATURE COMMUNICATIONS 2019",
+      "source_ids": [
+        "harney2019"
+      ],
+      "accent": "emerald",
+      "cue_frame": 1282,
+      "visual": "roopkund_lake_2014.jpg",
+      "credit": "Schwiki / Wikimedia Commons · CC BY-SA 4.0"
+    }
+  ],
+  "captions": [
+    {
+      "start": 0,
+      "end": 90,
+      "text": "अगर रूपकुंड स्केलेटन लेक की कहानी सुनी है, तो एक"
+    },
+    {
+      "start": 90,
+      "end": 202,
+      "text": "डीएनए रिपोर्ट ने सब पलट दिया — एक मिनट में जानो असली सच।"
+    },
+    {
+      "start": 202,
+      "end": 327,
+      "text": "उत्तराखंड में पाँच हज़ार उनतीस मीटर ऊपर, उन्नीस सौ"
+    },
+    {
+      "start": 327,
+      "end": 382,
+      "text": "बयालीस में सैकड़ों कंकाल मिले।"
+    },
+    {
+      "start": 382,
+      "end": 501,
+      "text": "सुना था — एक राजा की सेना ओलावृष्टि में खत्म हुई, या"
+    },
+    {
+      "start": 501,
+      "end": 539,
+      "text": "जापानी सैनिक थे।"
+    },
+    {
+      "start": 539,
+      "end": 641,
+      "text": "पर दो हज़ार उन्नीस की नेचर स्टडी में उल्टा निकला।"
+    },
+    {
+      "start": 641,
+      "end": 743,
+      "text": "ये एक साथ नहीं मरे — और रुको, ये आए कहाँ से थे?"
+    },
+    {
+      "start": 743,
+      "end": 855,
+      "text": "अड़तीस सैंपल में तेईस साउथ एशियन, चौदह ईस्टर्न"
+    },
+    {
+      "start": 855,
+      "end": 941,
+      "text": "मेडिटेरेनियन, और एक साउथईस्ट एशियन निकला।"
+    },
+    {
+      "start": 941,
+      "end": 1050,
+      "text": "वक़्त भी अलग — करीब आठ सौ और अठारह सौ ईस्वी, यानी"
+    },
+    {
+      "start": 1050,
+      "end": 1092,
+      "text": "हज़ार साल का फ़र्क़।"
+    },
+    {
+      "start": 1092,
+      "end": 1140,
+      "text": "उनका खाना तक अलग था।"
+    },
+    {
+      "start": 1140,
+      "end": 1257,
+      "text": "तो न ज़्यादातर ग्रीक थे, न कोई एक हादसा — ये अलग-अलग"
+    },
+    {
+      "start": 1257,
+      "end": 1284,
+      "text": "सदियों के लोग थे।"
+    },
+    {
+      "start": 1284,
+      "end": 1451,
+      "text": "इसे सेव करो, शेयर करो, और फ़ॉलो करो।"
+    }
+  ],
+  "audio_cues": [
+    {
+      "type": "sub_hit",
+      "frame": 0,
+      "gain": 0.58
+    },
+    {
+      "type": "paper",
+      "frame": 222,
+      "gain": 0.45
+    },
+    {
+      "type": "sub_hit",
+      "frame": 537,
+      "gain": 0.72
+    },
+    {
+      "type": "whoosh",
+      "frame": 681,
+      "gain": 0.48
+    },
+    {
+      "type": "riser",
+      "frame": 727,
+      "gain": 0.36
+    },
+    {
+      "type": "tick",
+      "frame": 783,
+      "gain": 0.45
+    },
+    {
+      "type": "tick",
+      "frame": 818,
+      "gain": 0.45
+    },
+    {
+      "type": "tick",
+      "frame": 879,
+      "gain": 0.45
+    },
+    {
+      "type": "whoosh",
+      "frame": 954,
+      "gain": 0.42
+    },
+    {
+      "type": "tick",
+      "frame": 1000,
+      "gain": 0.4
+    },
+    {
+      "type": "tick",
+      "frame": 1023,
+      "gain": 0.4
+    },
+    {
+      "type": "stamp",
+      "frame": 1138,
+      "gain": 0.6
+    },
+    {
+      "type": "chime",
+      "frame": 1282,
+      "gain": 0.42
+    }
+  ],
+  "rights": [
+    {
+      "file": "roopkund_lake_2014.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Schwiki / Wikimedia Commons · CC BY-SA 4.0",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Roopkund_Lake.jpg/1920px-Roopkund_Lake.jpg"
+    },
+    {
+      "file": "roopkund_mystery_lake_2016.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Shubhamrathod15 / Wikimedia Commons · CC BY-SA 4.0",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Roopkund_-_The_Mystery_Lake.jpg/1920px-Roopkund_-_The_Mystery_Lake.jpg"
+    },
+    {
+      "file": "roopkund_skeletons_2014.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Schwiki / Wikimedia Commons · CC BY-SA 4.0",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Human_Skeletons_in_Roopkund_Lake.jpg/1920px-Human_Skeletons_in_Roopkund_Lake.jpg"
+    },
+    {
+      "file": "roopkund_trishul_2013.jpg",
+      "license": "CC BY-SA 4.0",
+      "credit": "Ashokyadav739 / Wikimedia Commons · CC BY-SA 4.0",
+      "source_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Roopkund%2CTrishul%2CHimalayas.jpg/1920px-Roopkund%2CTrishul%2CHimalayas.jpg"
+    },
+    {
+      "file": "uttarakhand_locator.svg",
+      "license": "CC BY-SA 3.0",
+      "credit": "Planemad / Milenioscuro / Wikimedia Commons · CC BY-SA 3.0",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/India_Uttarakhand_location_map.svg"
+    },
+    {
+      "file": "crete_locator.svg",
+      "license": "CC BY-SA 3.0",
+      "credit": "Eric Gaba (Sting); Xfigpower / Wikimedia Commons · CC BY-SA 3.0",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Crete_location_map.svg"
+    },
+    {
+      "file": "nature_fig2_genetics.png",
+      "license": "CC BY 4.0",
+      "credit": "Harney et al., Nature Communications 2019 · CC BY 4.0",
+      "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-019-11357-9/MediaObjects/41467_2019_11357_Fig2_HTML.png"
+    },
+    {
+      "file": "nature_fig3_radiocarbon_isotopes.png",
+      "license": "CC BY 4.0",
+      "credit": "Harney et al., Nature Communications 2019 · CC BY 4.0",
+      "source_url": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-019-11357-9/MediaObjects/41467_2019_11357_Fig3_HTML.png"
+    }
+  ]
+}

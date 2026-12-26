@@ -11,6 +11,7 @@ import { CiaJfkOswaldVertical, getCiaJfkDuration } from "./documentary/compositi
 import { U2PowersVertical, U2_POWERS_DURATION } from "./documentary/compositions/U2PowersVertical";
 import { CyberHookDemo, CYBER_HOOK_DURATION } from "./documentary/compositions/CyberHookDemo";
 import { Rbi2000Vertical, RBI_2000_DURATION } from "./documentary/compositions/Rbi2000Vertical";
+import { RoopkundVertical, ROOPKUND_DURATION } from "./documentary/compositions/RoopkundVertical";
 
 export const Root: React.FC = () => (
   <>
@@ -106,6 +107,15 @@ export const Root: React.FC = () => (
         height={HEIGHT}
         fps={FPS}
         durationInFrames={RBI_2000_DURATION}
+        defaultProps={{}}
+      />
+      <Composition
+        id="RoopkundVertical"
+        component={RoopkundVertical}
+        width={WIDTH}
+        height={HEIGHT}
+        fps={FPS}
+        durationInFrames={ROOPKUND_DURATION}
         defaultProps={{}}
       />
     </Folder>

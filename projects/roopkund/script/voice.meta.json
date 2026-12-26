@@ -1,0 +1,14 @@
+{
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Charon",
+  "fallback_used": false,
+  "word_count": 134,
+  "duration_sec": 46.34,
+  "sample_rate": 24000,
+  "channels": 1,
+  "mean_volume_db": -18.0,
+  "max_volume_db": -0.7,
+  "sha256": "ae7e1f3b01e72488e4807f094be0b4e61d9d59a230c117412e048bba8702ca6e",
+  "tags_mode": "strip",
+  "generated_at": "2026-12-26T06:03:07.507471+00:00"
+}

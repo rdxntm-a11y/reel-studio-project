@@ -1,0 +1,43 @@
+ROOPKUND — VISUAL ATTRIBUTION / LICENSE LEDGER
+All assets are CC BY / CC BY-SA; display the credit string on screen when an asset appears.
+
+[roopkund_lake_2014.jpg] 1920x1285 | CC-BY-SA-4.0 | Schwiki / Wikimedia Commons · CC BY-SA 4.0
+  Source: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Roopkund_Lake.jpg/1920px-Roopkund_Lake.jpg
+  Page:   https://commons.wikimedia.org/wiki/File:Roopkund_Lake.jpg
+  License:https://creativecommons.org/licenses/by-sa/4.0 | SHA-256: 1c989ee658921112a265a3675c98ff3adb1a0fbd993f7954a10a993b5a6ddc4b
+
+[roopkund_mystery_lake_2016.jpg] 1920x1277 | CC-BY-SA-4.0 | Shubhamrathod15 / Wikimedia Commons · CC BY-SA 4.0
+  Source: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Roopkund_-_The_Mystery_Lake.jpg/1920px-Roopkund_-_The_Mystery_Lake.jpg
+  Page:   https://commons.wikimedia.org/wiki/File:Roopkund_-_The_Mystery_Lake.jpg
+  License:https://creativecommons.org/licenses/by-sa/4.0 | SHA-256: 720e14cd5ff64c5f5324ed8f1216f3537bd4b12b83fe8830b097044299387fae
+
+[roopkund_skeletons_2014.jpg] 1920x1344 | CC-BY-SA-4.0 | Schwiki / Wikimedia Commons · CC BY-SA 4.0
+  Source: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Human_Skeletons_in_Roopkund_Lake.jpg/1920px-Human_Skeletons_in_Roopkund_Lake.jpg
+  Page:   https://commons.wikimedia.org/wiki/File:Human_Skeletons_in_Roopkund_Lake.jpg
+  License:https://creativecommons.org/licenses/by-sa/4.0 | SHA-256: 0a492762b9e7e7fb840ac8d765732f740b728e2715a9dee5ac32c19e4bb68177
+
+[roopkund_trishul_2013.jpg] 1920x1440 | CC-BY-SA-4.0 | Ashokyadav739 / Wikimedia Commons · CC BY-SA 4.0
+  Source: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Roopkund%2CTrishul%2CHimalayas.jpg/1920px-Roopkund%2CTrishul%2CHimalayas.jpg
+  Page:   https://commons.wikimedia.org/wiki/File:Roopkund%2CTrishul%2CHimalayas.jpg
+  License:https://creativecommons.org/licenses/by-sa/4.0 | SHA-256: 7ed8189b96f4a188479c3ac70868d1342ad92930ed9321628ac405f56d0d6318
+
+[uttarakhand_locator.svg] 957x795 | CC-BY-SA-3.0 | Planemad / Milenioscuro / Wikimedia Commons · CC BY-SA 3.0
+  Source: https://upload.wikimedia.org/wikipedia/commons/f/f6/India_Uttarakhand_location_map.svg
+  Page:   https://commons.wikimedia.org/wiki/File:India_Uttarakhand_location_map.svg
+  License:https://creativecommons.org/licenses/by-sa/3.0 | SHA-256: b55a58cc67641f52e37e6c5a8c0fea356aa0bfab731d178d7f82a143ad444846
+
+[crete_locator.svg] 3370x1600 | CC-BY-SA-3.0 | Eric Gaba (Sting); Xfigpower / Wikimedia Commons · CC BY-SA 3.0
+  Source: https://upload.wikimedia.org/wikipedia/commons/2/23/Crete_location_map.svg
+  Page:   https://commons.wikimedia.org/wiki/File:Crete_location_map.svg
+  License:https://creativecommons.org/licenses/by-sa/3.0 | SHA-256: fcca5109d4a44aba8cf559f1044f86e8bf466a5e700377d7261aa16d4da8b180
+
+[nature_fig2_genetics.png] 2025x1495 | CC-BY-4.0 | Harney et al., Nature Communications 2019 · CC BY 4.0
+  Source: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-019-11357-9/MediaObjects/41467_2019_11357_Fig2_HTML.png
+  Page:   https://www.nature.com/articles/s41467-019-11357-9/figures/2
+  License:https://creativecommons.org/licenses/by/4.0/ | SHA-256: 9831f35f6cb7013bc14d0983fb2a518591b060625721b867208531fcb15e4d4e
+
+[nature_fig3_radiocarbon_isotopes.png] 1765x903 | CC-BY-4.0 | Harney et al., Nature Communications 2019 · CC BY 4.0
+  Source: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-019-11357-9/MediaObjects/41467_2019_11357_Fig3_HTML.png
+  Page:   https://www.nature.com/articles/s41467-019-11357-9/figures/3
+  License:https://creativecommons.org/licenses/by/4.0/ | SHA-256: 690fe05ee6acb43b82ee133b461bd05c9b53f21d44504922ae1cbf87c55c2cc6
+
