@@ -21,25 +21,25 @@
       "id": "contradiction",
       "start": 18.405,
       "end": 21.301,
-      "phrase": "पर दो हज़ार उन्नीस की नेचर स्टडी में उल्टा निकला।"
+      "phrase": "Par do hazaar unnis ki Nature study mein ulta nikla."
     },
     {
       "id": "origin",
       "start": 22.701,
       "end": 24.693,
-      "phrase": "और रुको, ये आए कहाँ से थे?"
+      "phrase": "Aur ruko, ye aaye kahan se the?"
     },
     {
       "id": "timeline",
       "start": 31.805,
       "end": 36.322,
-      "phrase": "वक़्त भी अलग — करीब आठ सौ और अठारह सौ ईस्वी, यानी हज़ार साल का फ़र्क़।"
+      "phrase": "Waqt bhi alag — kareeb aath sau aur atharah sau isvi, yaani hazaar saal ka farq."
     },
     {
       "id": "verdict",
       "start": 38.47,
       "end": 42.75,
-      "phrase": "तो न ज़्यादातर ग्रीक थे, न कोई एक हादसा — ये अलग-अलग सदियों के लोग थे।"
+      "phrase": "To na zyadatar Greek the, na koi ek hadsa — ye alag-alag sadiyon ke log the."
     }
   ],
   "beats": [
@@ -50,8 +50,8 @@
       "kind": "hook",
       "format": "COMMON_BELIEF",
       "kicker": "COMMON BELIEF / ROOPKUND",
-      "headline": "सैकड़ों कंकाल,\nएक हेलस्टॉर्म?",
-      "detail": "यही कहानी सदियों से चल रही है — लेकिन सच इससे कहीं अलग है",
+      "headline": "Saidhon kankal,\nEk hailstorm?",
+      "detail": "Yahi kahani sadiyon se chal rahi hai — lekin sach isse kahin alag hai",
       "stat": "5,029 m · ~40 m WIDE",
       "stat_label": "CHAMOLI, UTTARAKHAND · POPULAR ESTIMATE: 300–800",
       "source_ids": [
@@ -72,8 +72,8 @@
       "kind": "setup",
       "format": "COMMON_BELIEF",
       "kicker": "CHAMOLI / 2 SEP 1942",
-      "headline": "5,029 मीटर ऊपर",
-      "detail": "पहली आधिकारिक रिपोर्ट: H. K. Madhwal · सैकड़ों कंकाल, झील ~40 m चौड़ी",
+      "headline": "5,029 meter oopar",
+      "detail": "Pehli official report: H. K. Madhwal · saidhon kankal, jheel ~40 m chaudi",
       "stat": "5,029 m",
       "stat_label": "≈16,500 FT · BELOW TRISUL",
       "source_ids": [
@@ -95,8 +95,8 @@
       "kind": "folklore",
       "format": "COMMON_BELIEF",
       "kicker": "POPULAR CLAIM / DISPUTED",
-      "headline": "राजा की सेना?\nजापानी सैनिक?",
-      "detail": "ओलावृष्टि वाली कहानी सिर्फ़ पुरानी रिपोर्ट का एक अनुमान है — डीएनए से मेल नहीं खाती",
+      "headline": "Raja ki sena?\nJapanese sainik?",
+      "detail": "Olavrasti wali kahani sirf purani report ka ek anuman hai — DNA se match nahi karti",
       "stat": "DISPUTED",
       "stat_label": "ONE KING'S ARMY / JAPANESE SOLDIERS",
       "source_ids": [
@@ -118,8 +118,8 @@
       "kind": "contradiction",
       "format": "CONTRADICT",
       "kicker": "NATURE / HARNEY ET AL. 2019",
-      "headline": "2019 में\nउल्टा निकला",
-      "detail": "ये एक साथ नहीं मरे — और जिनके कंकाल हैं, वे भी एक जगह के नहीं थे",
+      "headline": "2019 mein\nulta nikla",
+      "detail": "Ye ek saath nahi mare — aur jinken kankal hain, woe bhi ek jagah ke nahi the",
       "stat": "NOT ONE EVENT",
       "stat_label": "38 GENOMES · 3 ANCESTRY GROUPS",
       "source_ids": [
@@ -137,8 +137,8 @@
       "kind": "counter",
       "format": "CONTRADICT",
       "kicker": "38 GENOMES / 2019 STUDY",
-      "headline": "कहाँ से आए थे?",
-      "detail": "अड़तीस सैंपल में तीन अलग पृष्ठभूमि",
+      "headline": "Kahan se aaye the?",
+      "detail": "Adtees sample mein teen alag pichhbhumi",
       "stat": "23 / 14 / 1",
       "stat_label": "SOUTH ASIAN / E. MEDITERRANEAN / SE ASIAN",
       "source_ids": [
@@ -175,7 +175,7 @@
       "kind": "timeline",
       "format": "STAY",
       "kicker": "RADIOCARBON / 95% CIs",
-      "headline": "1,000 साल का फ़र्क़",
+      "headline": "1,000 saal ka farq",
       "detail": "Roopkund_A ≈800 CE (I6943 675–769 · I6941 894–985 CE) · Roopkund_B ≈1800 CE",
       "stat": "~800 CE  ≠  ~1800 CE",
       "stat_label": "TWO SEPARATE PERIODS · NON-OVERLAPPING 95% CIs",
@@ -204,8 +204,8 @@
       "kind": "verdict",
       "format": "WHY",
       "kicker": "ISOTOPES δ13C / δ15N + DNA",
-      "headline": "न ज़्यादातर ग्रीक,\nन एक हादसा",
-      "detail": "खाना भी अलग था · 23/38 साउथ एशियन · Crete से सिर्फ़ आनुवंशिक समीपता, राष्ट्रीयता नहीं",
+      "headline": "Na zyadatar Greek,\nNa ek hadsa",
+      "detail": "Khana bhi alag tha · 23/38 South Asian · Crete se sirf ancestry affinity, nationality nahi",
       "stat": "NO SINGLE EVENT",
       "stat_label": "38 GENOMES · ISOTOPES δ13C/δ15N · HARNEY ET AL. 2019",
       "source_ids": [
@@ -223,8 +223,8 @@
       "kind": "outro",
       "format": "WHY",
       "kicker": "SOURCE / HARNEY ET AL., NATURE COMMUNICATIONS 2019",
-      "headline": "असली सच,\nएक मिनट में",
-      "detail": "क्या ये तीर्थयात्री थे या व्यापारी? अभी कोई पक्का जवाब नहीं — यही सबसे बड़ा सवाल है",
+      "headline": "Asli sach,\nEk minute mein",
+      "detail": "Kya ye tirthayatri the ya vyapari? Abhi koi pakka jawab nahi — yahi sabse bada sawal hai",
       "stat": "SAVE · SHARE · FOLLOW",
       "stat_label": "SOURCE: HARNEY ET AL., NATURE COMMUNICATIONS 2019",
       "source_ids": [
@@ -232,90 +232,120 @@
       ],
       "accent": "emerald",
       "cue_frame": 1282,
-      "visual": "roopkund_lake_2014.jpg",
-      "credit": "Schwiki / Wikimedia Commons · CC BY-SA 4.0"
+      "visual": "roopkund_trishul_2013.jpg",
+      "credit": "Ashokyadav739 / Wikimedia Commons · CC BY-SA 4.0"
     }
   ],
   "captions": [
     {
       "start": 0,
-      "end": 90,
-      "text": "अगर रूपकुंड स्केलेटन लेक की कहानी सुनी है, तो एक"
+      "end": 76,
+      "text": "agar Roopkund skeleton lake ki kahani suni hai, to"
     },
     {
-      "start": 90,
+      "start": 76,
+      "end": 141,
+      "text": "ek DNA report ne sab palat diya"
+    },
+    {
+      "start": 141,
       "end": 202,
-      "text": "डीएनए रिपोर्ट ने सब पलट दिया — एक मिनट में जानो असली सच।"
+      "text": "— ek minute mein jaano asli sach."
     },
     {
       "start": 202,
-      "end": 327,
-      "text": "उत्तराखंड में पाँच हज़ार उनतीस मीटर ऊपर, उन्नीस सौ"
+      "end": 296,
+      "text": "Uttarakhand mein paanch hazaar untees meter oopar,"
     },
     {
-      "start": 327,
+      "start": 296,
       "end": 382,
-      "text": "बयालीस में सैकड़ों कंकाल मिले।"
+      "text": "unn sau bayalis mein saikdon kankal mile."
     },
     {
       "start": 382,
-      "end": 501,
-      "text": "सुना था — एक राजा की सेना ओलावृष्टि में खत्म हुई, या"
+      "end": 444,
+      "text": "suna tha — ek raja ki sena"
     },
     {
-      "start": 501,
+      "start": 444,
+      "end": 494,
+      "text": "olavrasti mein khatm hui, ya"
+    },
+    {
+      "start": 494,
       "end": 539,
-      "text": "जापानी सैनिक थे।"
+      "text": "Japanese sainik the."
     },
     {
       "start": 539,
+      "end": 582,
+      "text": "par do hazaar unnis ki"
+    },
+    {
+      "start": 582,
       "end": 641,
-      "text": "पर दो हज़ार उन्नीस की नेचर स्टडी में उल्टा निकला।"
+      "text": "Nature study mein ulta nikla."
     },
     {
       "start": 641,
+      "end": 700,
+      "text": "ye ek saath nahin mare — aur"
+    },
+    {
+      "start": 700,
       "end": 743,
-      "text": "ये एक साथ नहीं मरे — और रुको, ये आए कहाँ से थे?"
+      "text": "ruko, ye aaye kahan se the?"
     },
     {
       "start": 743,
-      "end": 855,
-      "text": "अड़तीस सैंपल में तेईस साउथ एशियन, चौदह ईस्टर्न"
+      "end": 818,
+      "text": "adtees sample mein teees South Asian,"
     },
     {
-      "start": 855,
+      "start": 818,
+      "end": 879,
+      "text": "chaudah Eastern Mediterranean,"
+    },
+    {
+      "start": 879,
       "end": 941,
-      "text": "मेडिटेरेनियन, और एक साउथईस्ट एशियन निकला।"
+      "text": "aur ek Southeast Asian nikla."
     },
     {
       "start": 941,
-      "end": 1050,
-      "text": "वक़्त भी अलग — करीब आठ सौ और अठारह सौ ईस्वी, यानी"
+      "end": 1014,
+      "text": "waqt bhi alag — kareeb"
     },
     {
-      "start": 1050,
+      "start": 1014,
+      "end": 1048,
+      "text": "aath sau aur atharah sau isvi, yaani"
+    },
+    {
+      "start": 1048,
       "end": 1092,
-      "text": "हज़ार साल का फ़र्क़।"
+      "text": "hazaar saal ka farq."
     },
     {
       "start": 1092,
       "end": 1140,
-      "text": "उनका खाना तक अलग था।"
+      "text": "unka khana tak alag tha."
     },
     {
       "start": 1140,
-      "end": 1257,
-      "text": "तो न ज़्यादातर ग्रीक थे, न कोई एक हादसा — ये अलग-अलग"
+      "end": 1222,
+      "text": "to na zyadatar Greek the, na koi ek hadsa"
     },
     {
-      "start": 1257,
+      "start": 1222,
       "end": 1284,
-      "text": "सदियों के लोग थे।"
+      "text": "— ye alag-alag sadiyon ke log the."
     },
     {
       "start": 1284,
       "end": 1451,
-      "text": "इसे सेव करो, शेयर करो, और फ़ॉलो करो।"
+      "text": "ise SAVE karo, SHARE karo, aur FOLLOW karo."
     }
   ],
   "audio_cues": [

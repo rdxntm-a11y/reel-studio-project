@@ -114,6 +114,14 @@ test("audio master matches check.json with bounded, word-anchored cues", () => {
   }
 });
 
+test("rendered scene text is Roman Hinglish with zero Devanagari characters", () => {
+  const devanagari = /[\u0900-\u097F]/;
+  const composition = readFileSync(`${root}/src/documentary/compositions/RoopkundVertical.tsx`, "utf8");
+  const script = readFileSync(`${root}/projects/roopkund/scene-script.json`, "utf8");
+  assert.doesNotMatch(composition, devanagari);
+  assert.doesNotMatch(script, devanagari);
+});
+
 test("all 8 visual assets are local, licensed, attributed, and match rights.jsonl", () => {
   assert.equal(rights.length, 8);
   for (const r of rights) {
